@@ -1,0 +1,1 @@
+V5.2: replace app folder in existing GitHub project. Includes 100 x 100 questions, local PDF reader and four original PDF resources. No hosting deployment required. Existing Firebase sync for questions retained. PDF resources are bundled; no external website opens. Original study aids, not verified official past papers. Android build/device test required.
