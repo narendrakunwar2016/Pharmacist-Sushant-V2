@@ -1,0 +1,1001 @@
+﻿set,question,A,B,C,D,correct,subject
+1,Which medicine belongs to the Antithyroid drug class?,Simvastatin,Carbimazole,Amlodipine,Famotidine,B,Pharmacology – drug classes
+1,Which medicine belongs to the Benzodiazepine class?,Ipratropium,Diazepam,Carbimazole,Prednisolone,B,Pharmacology – drug classes
+1,A hypothetical prescription specifies 30 mg three times daily for 4 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,72 tablets,36 tablets,40 tablets,12 tablets,B,Pharmaceutical calculations
+1,Which term or structure matches this description: Formation of loose particle aggregates?,Sedimentation,Flocculation,Emulsion,Lozenge,B,Pharmaceutics – terminology
+1,Which of the following is a characteristic adverse effect or safety concern associated with Pioglitazone?,Fluid retention,Flatulence,Gastrointestinal intolerance,Genital mycotic infection,A,Pharmacology
+1,Which term or structure matches this description: Greasy semisolid preparation?,Ointment,Elixir,Lozenge,Comminution,A,Pharmaceutics – terminology
+1,Which description best matches Flocculation?,Liquid or semiliquid applied with rubbing,Promotes cohesion of tablet ingredients,Homogeneous molecular dispersion,Formation of loose particle aggregates,D,Pharmaceutics – terminology
+1,Which listed natural source is associated with Atropine?,Digitalis,Cascara,Belladonna,Senna,C,Pharmacognosy – plant constituents
+1,A one-compartment drug has apparent volume 24 L and elimination rate constant 0.2 per hour. Calculate clearance.,4.8 L/h,12 L/h,120 L/h,48 L/h,A,Pharmaceutical calculations
+1,Which description best matches Erythrocyte?,Oxygen transporting blood cell,Thyroid hormone production,Glucagon secretion,Principal functional cell of liver,A,Anatomy and physiology
+1,Oral dose 110 mg yields AUC 22; IV dose 55 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,55 %,37.5 %,13.75 %,27.5 %,D,Pharmaceutical calculations
+1,An IV infusion of 132 mL is to run over 3 hours with a 15 drops/mL set. What is the calculated rate?,22 drops/min,44 drops/min,5.5 drops/min,11 drops/min,D,Pharmaceutical calculations
+1,Which of the following is a characteristic adverse effect or safety concern associated with Ethambutol?,Crystal nephropathy,Optic neuritis,Dizziness,Hepatic injury,B,Pharmacology
+1,Which organism causes malaria?,Clostridium botulinum,Entamoeba histolytica,Plasmodium,Vibrio cholerae,C,Microbiology – organisms
+1,Which dosage form is a sweetened aqueous oral liquid?,Ointment,Patch,Syrup,Powder,C,General pharmacy
+1,Which description best matches Nephron?,Functional unit of kidney,Valve between left atrium and ventricle,Central regulation of body temperature,Major site of adult blood cell formation,A,Anatomy and physiology
+1,"Using alligation, how much of a 15% preparation is required to make 330 g of 7% by mixing with a 3% preparation?",82.5 g,220 g,165 g,110 g,D,Pharmaceutical calculations
+1,Which mechanism best explains the pharmacological action of Mannitol?,Raises tubular fluid osmolality,Inhibits sodium-potassium ATPase,Prolongs cardiac repolarization,Blocks Na-Cl cotransporter,A,Pharmacology
+1,An ideal first-order drug sample contains 88 mg. Its half-life is 3 hours. How much remains after 9 hours?,22 mg,5.5 mg,44 mg,11 mg,D,Pharmaceutical calculations
+1,Which characteristic constituent is associated with Opium poppy?,Ephedrine,Reserpine,Piperine,Morphine,D,Pharmacognosy – plant constituents
+1,Which of the following is a characteristic adverse effect or safety concern associated with Lidocaine?,Anticholinergic effects,Nausea in combination therapy,CNS toxicity at excessive levels,Retinal toxicity,C,Pharmacology
+1,A hypothetical IV bolus of 120 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,24 L,48 L,600 L,12 L,A,Pharmaceutical calculations
+1,Which drug–class pairing is correct for Albendazole?,Benzimidazole anthelmintic,Benzodiazepine,Hydantoin anticonvulsant,Antimycobacterial arabinosyl transferase inhibitor,A,Pharmacology
+1,Which drug class treats bacterial infections?,Antacids,Antihistamines,Antifungals,Antibiotics,D,General pharmacy
+1,Which drug is best matched to this mechanism: reduces uric acid synthesis?,Ibuprofen,Allopurinol,Methotrexate,Carbidopa,B,Pharmacology
+1,Which drug is best matched to this mechanism: stimulates beta-2 receptors?,Budesonide,Acarbose,Omeprazole,Salbutamol,D,Pharmacology
+1,What is the time required for drug concentration to decrease by half called?,Shelf life,Half-life,Lag time,Contact time,B,General pharmacy
+1,What is the chemical formula of Sodium bicarbonate?,H2O2,NH4Cl,CaCO3,NaHCO3,D,Pharmaceutical chemistry
+1,How many mL of a 15% w/v stock are needed to prepare 120 mL of a 3% w/v solution by dilution?,24 mL,60 mL,600 mL,96 mL,A,Pharmaceutical calculations
+1,Which drug class includes Carbimazole?,Short acting beta-2 agonist,Aldosterone antagonist,Antithyroid drug,Thyroid hormone,C,Pharmacology – drug classes
+1,Which description best matches Hypothalamus?,Pumps blood into aorta,Valve between right atrium and ventricle,Coordinates movement and balance,Central regulation of body temperature,D,Anatomy and physiology
+1,Which method separates components by differential distribution between stationary and mobile phases?,Gravimetry alone,Chromatography,Melting point alone,Polarimetry alone,B,Pharmaceutical chemistry
+1,Which disease is associated with Vibrio cholerae?,Cholera,Whooping cough,Tetanus,Typhoid fever,A,Microbiology – organisms
+1,Which of the following is a characteristic adverse effect or safety concern associated with Metronidazole?,Taste disturbance,QT interval prolongation,Peripheral neuropathy,Metallic taste,D,Pharmacology
+1,Which of the following is a characteristic adverse effect or safety concern associated with Ipratropium?,Headache,QT prolongation,Flatulence,Dry mouth,D,Pharmacology
+1,Which of the following is a characteristic adverse effect or safety concern associated with Atropine?,Tachyarrhythmia,Agranulocytosis,Tachycardia,Urinary retention,D,Pharmacology
+1,Which of the following is a characteristic adverse effect or safety concern associated with Amphotericin B?,Nephrotoxicity,Hyperkalemia,Taste disturbance,Hepatic injury,A,Pharmacology
+1,Which of the following is a characteristic adverse effect or safety concern associated with Allopurinol?,Severe cutaneous reactions,Respiratory depression,Dilutional hyponatremia,Cardiovascular thrombotic risk,A,Pharmacology
+1,Which medicine belongs to the Calcium channel blocker class?,Ceftriaxone,Levothyroxine,Amlodipine,Allopurinol,C,Pharmacology – drug classes
+1,Which description best matches Unit dose distribution?,Classification by annual consumption value,Individual ready to administer doses,Sterilization by saturated steam under pressure,Classification by movement rate,B,Hospital and community pharmacy
+1,A suspension forms a hard sediment that cannot be redispersed. Which problem has occurred?,Phase inversion,Caking,Sublimation,Creaming,B,Pharmaceutics
+1,A pharmacy uses 33 units per day. Supplier lead time is 6 days and safety stock is 66 units. What reorder point should be used?,297 units,264 units,66 units,198 units,B,Pharmaceutical calculations
+1,A 110 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,4400 g,4290 g,2200 g,5500 g,A,Pharmaceutical calculations
+1,Which mechanism best explains the pharmacological action of Fluoxetine?,Preferentially inhibits cyclooxygenase-2,Modulates dopamine and serotonin receptors,Reversibly inhibits cyclooxygenase,Inhibits serotonin reuptake transporter,D,Pharmacology
+1,Which drug–class pairing is correct for Pioglitazone?,Fibrate,SGLT2 inhibitor,Thiazolidinedione,Leukotriene receptor antagonist,C,Pharmacology
+1,Which medicine belongs to the Proton pump inhibitor class?,Amitriptyline,Levothyroxine,Ibuprofen,Omeprazole,D,Pharmacology – drug classes
+1,Which description best matches Medication reconciliation?,Temperature controlled storage and transport,Protecting private patient information,Comparison of medication lists across transitions,Classification by criticality,C,Hospital and community pharmacy
+1,Which of the following is a characteristic adverse effect or safety concern associated with Terbinafine?,Respiratory depression,Peripheral neuropathy,Taste disturbance,Crystal nephropathy,C,Pharmacology
+1,Which mechanism best explains the pharmacological action of Hydrochlorothiazide?,Inhibits ADP-mediated platelet activation,Blocks Na-Cl cotransporter,Blocks aldosterone receptor,Blocks beta-1 and beta-2 receptors,B,Pharmacology
+1,Which of the following is a characteristic adverse effect or safety concern associated with Verapamil?,Hyponatremia,Bronchospasm,Rebound hypertension after abrupt withdrawal,Constipation,D,Pharmacology
+2,A hypothetical IV bolus of 140 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,14 L,700 L,28 L,56 L,C,Pharmaceutical calculations
+2,Which listed natural source is associated with Emetine?,Rauwolfia,Belladonna,Ipecac,Black pepper,C,Pharmacognosy – plant constituents
+2,What is the chemical formula of Barium sulfate?,Mg(OH)2,NaOH,BaSO4,C6H12O6,C,Pharmaceutical chemistry
+2,Which drug–class pairing is correct for Propranolol?,Organic nitrate,Dihydropyridine calcium channel blocker,Mineralocorticoid antagonist,Nonselective beta blocker,D,Pharmacology
+2,Which plant constituent class includes quinine?,Alkaloids,Polysaccharides,Saponins,Fixed oils,A,Pharmacognosy
+2,Which mechanism best explains the pharmacological action of Nitroglycerin?,Inhibits HMG-CoA reductase,Blocks L-type calcium channels in vascular smooth muscle,Blocks vascular alpha-1 receptors,Increases nitric oxide signaling,D,Pharmacology
+2,Which description best matches Liniment?,Inhibits microbial growth,Reduction of dispersed phase droplet size,Fraction reaching systemic circulation unchanged,Liquid or semiliquid applied with rubbing,D,Pharmaceutics – terminology
+2,"Using alligation, how much of a 16% preparation is required to make 360 g of 8% by mixing with a 4% preparation?",90 g,180 g,240 g,120 g,D,Pharmaceutical calculations
+2,Which term or structure matches this description: Particle size reduction?,Suppository,Disintegrant,Suspension,Comminution,D,Pharmaceutics – terminology
+2,Which of the following is a characteristic adverse effect or safety concern associated with Clonidine?,Heparin-induced thrombocytopenia,Rebound hypertension after abrupt withdrawal,Thyroid dysfunction,Bleeding,B,Pharmacology
+2,A 120 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,2400 g,4680 g,6000 g,4800 g,D,Pharmaceutical calculations
+2,Which description best matches Alveolus?,Site of pulmonary gas exchange,Valve between right atrium and ventricle,Catecholamine secretion,Central regulation of body temperature,A,Anatomy and physiology
+2,Which drug–class pairing is correct for Levetiracetam?,Peripheral decarboxylase inhibitor,SV2A ligand,Typical antipsychotic,Benzodiazepine,B,Pharmacology
+2,Which substance is the main solvent in aqueous solutions?,Water,Oil,Ethanol,Glycerol,A,General pharmacy
+2,Which of the following is a characteristic adverse effect or safety concern associated with Furosemide?,Hyponatremia,Thyroid dysfunction,Bleeding,Hypokalemia,D,Pharmacology
+2,Which disease is associated with Rabies virus?,Gonorrhea,Tuberculosis,Rabies,Cholera,C,Microbiology – organisms
+2,Which dosage form contains drug enclosed in a shell?,Patch,Solution,Capsule,Ointment,C,General pharmacy
+2,Oral dose 120 mg yields AUC 24; IV dose 60 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,15 %,40 %,30 %,60 %,C,Pharmaceutical calculations
+2,A pharmacy uses 36 units per day. Supplier lead time is 7 days and safety stock is 72 units. What reorder point should be used?,252 units,72 units,360 units,324 units,D,Pharmaceutical calculations
+2,Which drug–class pairing is correct for Budesonide?,Peripheral opioid agonist,Short-acting muscarinic antagonist,Inhaled glucocorticoid,H2 receptor antagonist,C,Pharmacology
+2,An IV infusion of 192 mL is to run over 4 hours with a 15 drops/mL set. What is the calculated rate?,48 drops/min,24 drops/min,6 drops/min,12 drops/min,D,Pharmaceutical calculations
+2,Which instrument measures temperature?,Thermometer,Burette,Barometer,Balance,A,General pharmacy
+2,Which drug–class pairing is correct for Metformin?,SGLT2 inhibitor,P2Y12 inhibitor,Biguanide,Short-acting beta-2 agonist,C,Pharmacology
+2,Which compound has formula BaSO4?,Potassium permanganate,Ammonium chloride,Barium sulfate,Acetic acid,C,Pharmaceutical chemistry
+2,Which drug is best matched to this mechanism: inhibits dihydrofolate reductase?,Methotrexate,Hydroxychloroquine,Alendronate,Desmopressin,A,Pharmacology
+2,Which description best matches Recall?,Sterilization by saturated steam under pressure,Removal of affected products from distribution,Classification by movement rate,Stock isolated pending quality decision,B,Hospital and community pharmacy
+2,A tablet separates into upper and lower horizontal layers. Which defect describes this?,Lamination,Picking,Chipping,Mottling,A,Pharmaceutics
+2,Which medicine belongs to the Sulfonylurea class?,Carbimazole,Prednisolone,Glibenclamide,Cetirizine,C,Pharmacology – drug classes
+2,Which drug class includes Losartan?,Angiotensin receptor blocker,Parenteral anticoagulant,Thiazide diuretic,Thyroid hormone,A,Pharmacology – drug classes
+2,A hypothetical prescription specifies 40 mg three times daily for 5 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,20 tablets,60 tablets,120 tablets,65 tablets,B,Pharmaceutical calculations
+2,Which description best matches Thyroid follicular cell?,Valve between right atrium and ventricle,Principal functional cell of liver,Thyroid hormone production,Major site of nutrient absorption,C,Anatomy and physiology
+2,Which mechanism best explains the pharmacological action of Carbamazepine?,Modulates dopamine and serotonin receptors,Binds synaptic vesicle protein 2A,Prolongs GABA-A chloride channel opening duration,Limits repetitive neuronal sodium channel firing,D,Pharmacology
+2,Which drug class includes Ondansetron?,Antiviral,Thiazide diuretic,Xanthine oxidase inhibitor,5-HT3 antagonist,D,Pharmacology – drug classes
+2,Which drug–class pairing is correct for Clonidine?,Indirect anticoagulant,Cardiac glycoside,Dihydropyridine calcium channel blocker,Central alpha-2 agonist,D,Pharmacology
+2,Which of the following is a characteristic adverse effect or safety concern associated with Azithromycin?,QT interval prolongation,Bloating,Photosensitivity,Tendinopathy,A,Pharmacology
+2,Which of the following is a characteristic adverse effect or safety concern associated with Finasteride?,Uterine hyperstimulation,Sexual adverse effects,Bradycardia,Urinary retention,B,Pharmacology
+2,Which mechanism accounts for the antiplatelet action of low-dose aspirin?,ADP receptor activation,Irreversible platelet COX inhibition,Reversible thrombin inhibition,Vitamin K antagonism,B,Pharmacology
+2,Which drug–class pairing is correct for Isoniazid?,Antimycobacterial arabinosyl transferase inhibitor,Nitroimidazole,Antimycobacterial agent,Polyene antifungal,C,Pharmacology
+2,Which description best matches Cerebellum?,Thyroid hormone production,Parathyroid hormone secretion,Coordinates movement and balance,Pumps blood into pulmonary artery,C,Anatomy and physiology
+2,A one-compartment drug has apparent volume 28 L and elimination rate constant 0.2 per hour. Calculate clearance.,14 L/h,56 L/h,140 L/h,5.6 L/h,D,Pharmaceutical calculations
+2,An ideal first-order drug sample contains 96 mg. Its half-life is 4 hours. How much remains after 12 hours?,48 mg,24 mg,12 mg,6 mg,C,Pharmaceutical calculations
+2,Which mechanism best explains the pharmacological action of Albendazole?,Interferes with arabinogalactan synthesis,Inhibits viral DNA polymerase after activation,Inhibits parasite microtubule formation,Inhibits fungal 14-alpha-demethylase,C,Pharmacology
+2,Which drug class includes Doxycycline?,P2Y12 inhibitor,H1 antihistamine,Typical antipsychotic,Tetracycline antibiotic,D,Pharmacology – drug classes
+2,Which disease is associated with Clostridium tetani?,Cholera,Tetanus,Botulism,Tuberculosis,B,Microbiology – organisms
+2,Which term or structure matches this description: Detection and prevention of adverse medicine effects?,Recall,Formulary,Pharmacovigilance,Medication reconciliation,C,Hospital and community pharmacy
+2,Which drug is best matched to this mechanism: forms reactive intermediates that damage microbial DNA?,Metronidazole,Trimethoprim,Doxycycline,Fluconazole,A,Pharmacology
+2,How many mL of a 20% w/v stock are needed to prepare 140 mL of a 4% w/v solution by dilution?,28 mL,70 mL,700 mL,112 mL,A,Pharmaceutical calculations
+2,Which of the following is a characteristic adverse effect or safety concern associated with Diazepam?,Hepatic enzyme elevation,Respiratory depression,Sedation,Nephrotoxicity,C,Pharmacology
+2,Which description best matches Sieving?,Promotes cohesion of tablet ingredients,Liquid immobilized in a network,Compressed solid dosage form,Separation by particle size,D,Pharmaceutics – terminology
+2,A patient using salbutamol develops tremor shortly after inhalation. Which receptor explains its principal therapeutic action?,Beta-2 adrenergic,Alpha-1 adrenergic,Muscarinic M3,Histamine H1,A,Pharmacology
+3,Which drug–class pairing is correct for Colchicine?,Microtubule inhibitor,Opioid analgesic,Thionamide,Thyroid hormone replacement,A,Pharmacology
+3,A pharmacy uses 39 units per day. Supplier lead time is 8 days and safety stock is 78 units. What reorder point should be used?,390 units,312 units,78 units,429 units,A,Pharmaceutical calculations
+3,Which mechanism best explains the pharmacological action of Tamsulosin?,Activates uterine oxytocin receptors,Relaxes smooth muscle in prostate and bladder neck,Stimulates muscarinic receptors,Competitively blocks muscarinic receptors,B,Pharmacology
+3,Which of the following is a characteristic adverse effect or safety concern associated with Sildenafil?,Uterine hyperstimulation,Tachycardia,Hypotension with nitrates,Somnolence,C,Pharmacology
+3,Which term or structure matches this description: Prevention of microbial contamination?,Quarantine stock,FIFO,Batch number,Aseptic technique,D,Hospital and community pharmacy
+3,Which of the following is a characteristic adverse effect or safety concern associated with Sitagliptin?,Neuropsychiatric reactions,Gastrointestinal intolerance,Possible pancreatitis,Dry mouth,C,Pharmacology
+3,Oral dose 130 mg yields AUC 26; IV dose 65 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,65 %,42.5 %,32.5 %,16.25 %,C,Pharmaceutical calculations
+3,Which drug is best matched to this mechanism: raises tubular fluid osmolality?,Mannitol,Spironolactone,Digoxin,Propranolol,A,Pharmacology
+3,How many mL of a 25% w/v stock are needed to prepare 160 mL of a 5% w/v solution by dilution?,128 mL,800 mL,80 mL,32 mL,D,Pharmaceutical calculations
+3,An IV infusion of 260 mL is to run over 5 hours with a 15 drops/mL set. What is the calculated rate?,26 drops/min,6.5 drops/min,13 drops/min,52 drops/min,C,Pharmaceutical calculations
+3,Which term or structure matches this description: Catecholamine secretion?,Parathyroid gland,Tricuspid valve,Thyroid follicular cell,Adrenal medulla,D,Anatomy and physiology
+3,Which vitamin is associated with blood clotting?,Vitamin K,Vitamin C,Vitamin B12,Vitamin A,A,General pharmacy
+3,A 130 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,5070 g,2600 g,6500 g,5200 g,D,Pharmaceutical calculations
+3,A hypothetical prescription specifies 50 mg three times daily for 6 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,30 tablets,90 tablets,180 tablets,96 tablets,B,Pharmaceutical calculations
+3,Which organ filters blood to form urine?,Kidney,Lung,Stomach,Heart,A,General pharmacy
+3,Which mechanism best explains the pharmacological action of Celecoxib?,Inhibits serotonin reuptake transporter,Activates mu opioid receptors,Preferentially inhibits cyclooxygenase-2,Reduces peripheral levodopa conversion,C,Pharmacology
+3,Which test assesses tablet resistance to abrasion during handling?,Sterility,Disintegration,Friability,Assay,C,Pharmaceutics
+3,Which organism causes whooping cough?,Mycobacterium tuberculosis,Bordetella pertussis,Clostridium botulinum,Entamoeba histolytica,B,Microbiology – organisms
+3,Which term or structure matches this description: Promotes tablet breakup?,Suppository,Distillation,Sieving,Disintegrant,D,Pharmaceutics – terminology
+3,Which drug–class pairing is correct for Pilocarpine?,Muscarinic agonist,5-alpha reductase inhibitor,Second-generation H1 antagonist,Thionamide,A,Pharmacology
+3,Which listed natural source is associated with Eugenol?,Ginger,Cascara,Colchicum,Clove,D,Pharmacognosy – plant constituents
+3,Which of the following is a characteristic adverse effect or safety concern associated with Spironolactone?,Constipation,Hyperkalemia,First-dose orthostatic hypotension,Thyroid dysfunction,B,Pharmacology
+3,An ideal first-order drug sample contains 104 mg. Its half-life is 5 hours. How much remains after 15 hours?,52 mg,6.5 mg,13 mg,26 mg,C,Pharmaceutical calculations
+3,"Using alligation, how much of a 14% preparation is required to make 390 g of 6% by mixing with a 2% preparation?",195 g,130 g,260 g,97.5 g,B,Pharmaceutical calculations
+3,Which drug is best matched to this mechanism: inhibits serotonin reuptake transporter?,Levetiracetam,Fluoxetine,Celecoxib,Phenytoin,B,Pharmacology
+3,Which compound has formula NaHCO3?,Potassium permanganate,Hydrochloric acid,Zinc sulfate,Sodium bicarbonate,D,Pharmaceutical chemistry
+3,Which description best matches Pancreatic beta cell?,Catecholamine secretion,Pumps blood into aorta,Functional unit of kidney,Insulin secretion,D,Anatomy and physiology
+3,Which drug–class pairing is correct for Clozapine?,Typical antipsychotic,Atypical antipsychotic,Benzodiazepine,SV2A ligand,B,Pharmacology
+3,A hypothetical IV bolus of 160 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,800 L,64 L,16 L,32 L,D,Pharmaceutical calculations
+3,Which medicine belongs to the Thyroid hormone class?,Levothyroxine,Ceftriaxone,Metronidazole,Warfarin,A,Pharmacology – drug classes
+3,Which drug class includes Metformin?,Opioid analgesic,Statin,Biguanide,Azole antifungal,C,Pharmacology – drug classes
+3,Which mechanism best explains the pharmacological action of Cetirizine?,Alters lysosomal function,Inhibits dihydrofolate reductase,Increases cardiac contractility via beta-1 signaling,Blocks peripheral histamine H1 receptors,D,Pharmacology
+3,A one-compartment drug has apparent volume 32 L and elimination rate constant 0.2 per hour. Calculate clearance.,64 L/h,160 L/h,16 L/h,6.4 L/h,D,Pharmaceutical calculations
+3,Which compound has formula KMnO4?,Zinc sulfate,Potassium permanganate,Magnesium hydroxide,Calcium carbonate,B,Pharmaceutical chemistry
+3,Which drug is best matched to this mechanism: stabilizes inactivated voltage-gated sodium channels?,Phenobarbital,Levetiracetam,Phenytoin,Fluoxetine,C,Pharmacology
+3,Which of the following is a characteristic adverse effect or safety concern associated with Clopidogrel?,Bronchospasm,Bleeding and elevated INR,Gastrointestinal intolerance,Bleeding,D,Pharmacology
+3,Which description best matches Capsule?,Freeze drying,Promotes cohesion of tablet ingredients,Particle size reduction,Drug enclosed in a shell,D,Pharmaceutics – terminology
+3,Which mechanism best explains the pharmacological action of Levodopa?,Blocks central dopamine D2 receptors,Converted to dopamine in the CNS,Modulates dopamine and serotonin receptors,Reversibly inhibits cyclooxygenase,B,Pharmacology
+3,Which drug–class pairing is correct for Omeprazole?,Short-acting beta-2 agonist,Osmotic laxative,H2 receptor antagonist,Proton pump inhibitor,D,Pharmacology
+3,Which organism causes candidiasis?,Corynebacterium diphtheriae,Plasmodium,Giardia duodenalis,Candida albicans,D,Microbiology – organisms
+3,Which of the following is a characteristic adverse effect or safety concern associated with Propranolol?,Hyponatremia,Rebound hypertension after abrupt withdrawal,Bronchospasm,Thyroid dysfunction,C,Pharmacology
+3,Which description best matches Parathyroid gland?,Stores and concentrates bile,Major site of nutrient absorption,Pumps blood into pulmonary artery,Parathyroid hormone secretion,D,Anatomy and physiology
+3,Which organ produces insulin?,Kidney,Pancreas,Liver,Lung,B,General pharmacy
+3,Which drug is best matched to this mechanism: prolongs cardiac repolarization?,Amiodarone,Verapamil,Heparin,Ezetimibe,A,Pharmacology
+3,Which drug is best matched to this mechanism: blocks aldosterone receptor?,Hydrochlorothiazide,Amlodipine,Amiodarone,Spironolactone,D,Pharmacology
+3,Which drug–class pairing is correct for Finasteride?,5-alpha reductase inhibitor,Bisphosphonate,Adrenergic agonist,Muscarinic agonist,A,Pharmacology
+3,Which document is most useful for tracking incoming and outgoing quantities of one inventory item?,Adverse event form,Patient consent form,Stock card,Temperature chart,C,Hospital and community pharmacy
+3,Which drug–class pairing is correct for Glipizide?,Statin,Sulfonylurea,SGLT2 inhibitor,Alpha-glucosidase inhibitor,B,Pharmacology
+3,Which listed natural source is associated with Cascarosides?,Peppermint,Colchicum,Cinchona,Cascara,D,Pharmacognosy – plant constituents
+3,Which description best matches Tablet?,Compressed solid dosage form,Solid preparation dissolved slowly in mouth,Liquid or semiliquid applied with rubbing,Dosage form for vaginal insertion,A,Pharmaceutics – terminology
+4,Which organism causes cholera?,Plasmodium,Vibrio cholerae,Clostridium tetani,Giardia duodenalis,B,Microbiology – organisms
+4,Which term describes the reason for using a medicine?,Expiry,Batch number,Contraindication,Indication,D,General pharmacy
+4,Which of the following is a characteristic adverse effect or safety concern associated with Trimethoprim?,Nephrotoxicity,Metallic taste,Peripheral neuropathy,Hyperkalemia,D,Pharmacology
+4,A hypothetical IV bolus of 180 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,72 L,900 L,18 L,36 L,D,Pharmaceutical calculations
+4,Which organism causes tuberculosis?,Corynebacterium diphtheriae,Mycobacterium tuberculosis,Salmonella Typhi,Rabies virus,B,Microbiology – organisms
+4,Which route delivers a drug directly into a vein?,Intravenous,Oral,Topical,Rectal,A,General pharmacy
+4,Which term or structure matches this description: Inhibits microbial growth?,Emulsion,Lyophilization,Preservative,Lozenge,C,Pharmaceutics – terminology
+4,Which drug class includes Clopidogrel?,P2Y12 inhibitor,Angiotensin receptor blocker,Biguanide,Xanthine oxidase inhibitor,A,Pharmacology – drug classes
+4,Which mechanism best explains the pharmacological action of Acyclovir?,Enhances GABA-A chloride channel opening frequency,Binds ergosterol and forms membrane pores,Inhibits viral DNA polymerase after activation,Inhibits bacterial DNA-dependent RNA polymerase,C,Pharmacology
+4,An IV infusion of 112 mL is to run over 2 hours with a 15 drops/mL set. What is the calculated rate?,14 drops/min,56 drops/min,28 drops/min,7 drops/min,A,Pharmaceutical calculations
+4,Which drug–class pairing is correct for Oxytocin?,Acetylcholinesterase inhibitor,Bisphosphonate,Carbonic anhydrase inhibitor,Uterotonic,D,Pharmacology
+4,Which of the following is a characteristic adverse effect or safety concern associated with Heparin?,Gastrointestinal intolerance,Bleeding and elevated INR,Heparin-induced thrombocytopenia,Gastrointestinal symptoms,C,Pharmacology
+4,Which drug–class pairing is correct for Warfarin?,Cardiac glycoside,Central alpha-2 agonist,Vitamin K antagonist,Class III antiarrhythmic,C,Pharmacology
+4,Which term or structure matches this description: Liquid immobilized in a network?,Comminution,Gel,Capsule,Filtration,B,Pharmaceutics – terminology
+4,Which listed natural source is associated with Gingerols?,Ginger,Colchicum,Nux vomica,Turmeric,A,Pharmacognosy – plant constituents
+4,Which mechanism best explains the pharmacological action of Budesonide?,Blocks airway muscarinic receptors,Suppresses airway inflammatory gene expression,Blocks cysteinyl leukotriene type 1 receptor,Reduces proximal tubular glucose reabsorption,B,Pharmacology
+4,A pharmacy uses 42 units per day. Supplier lead time is 5 days and safety stock is 84 units. What reorder point should be used?,210 units,294 units,84 units,336 units,B,Pharmaceutical calculations
+4,Which mechanism best explains the pharmacological action of Atorvastatin?,Inhibits ADP-mediated platelet activation,Inhibits HMG-CoA reductase,Inhibits vitamin K epoxide reductase,Inhibits sodium-potassium ATPase,B,Pharmacology
+4,Which drug class includes Amoxicillin?,Short acting beta-2 agonist,Antiviral,P2Y12 inhibitor,Penicillin antibiotic,D,Pharmacology – drug classes
+4,A refrigerator temperature log shows an excursion outside a product's labeled range. What is the appropriate first stock action?,Dispense immediately,Relabel expiry date,Freeze all stock,Quarantine affected stock pending assessment,D,Hospital and community pharmacy
+4,A hypothetical prescription specifies 60 mg three times daily for 7 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,42 tablets,133 tablets,252 tablets,126 tablets,D,Pharmaceutical calculations
+4,Which drug class includes Azithromycin?,Antiviral,Biguanide,Nitroimidazole,Macrolide antibiotic,D,Pharmacology – drug classes
+4,Which drug class includes Salbutamol?,Short acting beta-2 agonist,Antithyroid drug,Beta blocker,Glucocorticoid,A,Pharmacology – drug classes
+4,Which description best matches Left ventricle?,Valve between right atrium and ventricle,Pumps blood into pulmonary artery,Site of pulmonary gas exchange,Pumps blood into aorta,D,Anatomy and physiology
+4,Which mechanism best explains the pharmacological action of Ezetimibe?,Inhibits intestinal NPC1L1 transporter,Prolongs cardiac repolarization,Delays intestinal carbohydrate digestion,Potentiates antithrombin activity,A,Pharmacology
+4,Which drug is best matched to this mechanism: provides synthetic T4?,Methotrexate,Levothyroxine,Lidocaine,Alendronate,B,Pharmacology
+4,Which compound has formula CaCl2?,Glucose,Water,Calcium chloride,Ethanol,C,Pharmaceutical chemistry
+4,Which term or structure matches this description: Dosage form for vaginal insertion?,Lyophilization,Solution,Pessary,Tablet,C,Pharmaceutics – terminology
+4,An ideal first-order drug sample contains 112 mg. Its half-life is 6 hours. How much remains after 18 hours?,28 mg,14 mg,7 mg,56 mg,B,Pharmaceutical calculations
+4,Which drug–class pairing is correct for Hydrochlorothiazide?,Nonselective beta blocker,Thiazide diuretic,Alpha-1 blocker,Non-dihydropyridine calcium channel blocker,B,Pharmacology
+4,Which drug is best matched to this mechanism: reduces hepatic gluconeogenesis?,Atorvastatin,Metformin,Acarbose,Heparin,B,Pharmacology
+4,Which drug–class pairing is correct for Rifampicin?,Rifamycin,Nitroimidazole,Macrolide,Antimycobacterial agent,A,Pharmacology
+4,Which term or structure matches this description: Reduction of dispersed phase droplet size?,Homogenization,Sieving,Lozenge,Suppository,A,Pharmaceutics – terminology
+4,Oral dose 140 mg yields AUC 28; IV dose 70 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,45 %,70 %,35 %,17.5 %,C,Pharmaceutical calculations
+4,Which drug is best matched to this mechanism: reversibly inhibits cyclooxygenase?,Colchicine,Methotrexate,Lidocaine,Ibuprofen,D,Pharmacology
+4,Which constituent class of Digitalis is responsible for its characteristic cardiac activity?,Anthraquinones,Tannins,Cardiac glycosides,Volatile oils,C,Pharmacognosy
+4,Which term or structure matches this description: Thyroid hormone production?,Tricuspid valve,Thyroid follicular cell,Small intestine,Alveolus,B,Anatomy and physiology
+4,Which acid is found in gastric juice?,Hydrochloric acid,Citric acid,Acetic acid,Sulfuric acid,A,General pharmacy
+4,Which of the following is a characteristic adverse effect or safety concern associated with Amitriptyline?,Anticholinergic effects,Acute dystonia,Cardiovascular thrombotic risk,Severe neutropenia,A,Pharmacology
+4,"Using alligation, how much of a 15% preparation is required to make 420 g of 7% by mixing with a 3% preparation?",210 g,105 g,140 g,280 g,C,Pharmaceutical calculations
+4,Which drug–class pairing is correct for Adrenaline?,PDE5 inhibitor,Acetylcholinesterase inhibitor,Second-generation H1 antagonist,Adrenergic agonist,D,Pharmacology
+4,Which deficiency manifestation is associated with Vitamin C?,Pellagra,Rickets in children,Beriberi,Scurvy,D,Biochemistry – vitamins
+4,Which compound has formula HCl?,Acetic acid,Hydrochloric acid,Sodium hydroxide,Ethanol,B,Pharmaceutical chemistry
+4,A 140 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,5600 g,2800 g,5460 g,7000 g,A,Pharmaceutical calculations
+4,Which description best matches FEFO?,First expiry first out,Detection and prevention of adverse medicine effects,First in first out,Explaining safe and appropriate medicine use,A,Hospital and community pharmacy
+4,A one-compartment drug has apparent volume 36 L and elimination rate constant 0.2 per hour. Calculate clearance.,180 L/h,7.2 L/h,18 L/h,72 L/h,B,Pharmaceutical calculations
+4,How many mL of a 10% w/v stock are needed to prepare 180 mL of a 2% w/v solution by dilution?,144 mL,90 mL,36 mL,900 mL,C,Pharmaceutical calculations
+4,Which medicine belongs to the Xanthine oxidase inhibitor class?,Metformin,Allopurinol,Gentamicin,Cetirizine,B,Pharmacology – drug classes
+4,Which drug class includes Fluoxetine?,NSAID,Fluoroquinolone antibiotic,Antimuscarinic bronchodilator,SSRI,D,Pharmacology – drug classes
+4,Which of the following is a characteristic adverse effect or safety concern associated with Ondansetron?,Oral candidiasis,Neuropsychiatric reactions,Hypomagnesemia with prolonged use,QT prolongation,D,Pharmacology
+5,Which term or structure matches this description: Approved list of medicines?,Autoclave,Unit dose distribution,Formulary,FEFO,C,Hospital and community pharmacy
+5,A one-compartment drug has apparent volume 40 L and elimination rate constant 0.2 per hour. Calculate clearance.,80 L/h,8 L/h,200 L/h,20 L/h,B,Pharmaceutical calculations
+5,Which compound has formula ZnSO4?,Sodium hydroxide,Ethanol,Zinc sulfate,Potassium chloride,C,Pharmaceutical chemistry
+5,A 150 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,7500 g,3000 g,5850 g,6000 g,D,Pharmaceutical calculations
+5,Which medicine belongs to the Tricyclic antidepressant class?,Amitriptyline,Doxycycline,Fluconazole,Amlodipine,A,Pharmacology – drug classes
+5,Which of the following is a characteristic adverse effect or safety concern associated with Doxycycline?,QT prolongation,Photosensitivity,QT interval prolongation,Peripheral neuropathy,B,Pharmacology
+5,Which of the following is a characteristic adverse effect or safety concern associated with Ciprofloxacin?,Ototoxicity,Orange discoloration of body fluids,Tendinopathy,QT interval prolongation,C,Pharmacology
+5,Which drug is best matched to this mechanism: reduces proximal tubular bicarbonate reabsorption?,Pilocarpine,Finasteride,Acetazolamide,Cetirizine,C,Pharmacology
+5,An IV infusion of 180 mL is to run over 3 hours with a 15 drops/mL set. What is the calculated rate?,7.5 drops/min,15 drops/min,60 drops/min,30 drops/min,B,Pharmaceutical calculations
+5,Which drug is best matched to this mechanism: blocks peripheral histamine H1 receptors?,Oxytocin,Alendronate,Levothyroxine,Cetirizine,D,Pharmacology
+5,Which of the following is a characteristic adverse effect or safety concern associated with Morphine?,Acute dystonia,Myelosuppression,Sexual dysfunction,Respiratory depression,D,Pharmacology
+5,Which deficiency manifestation is associated with Vitamin K?,Impaired clotting factor activation,Beriberi,Scurvy,Pellagra,A,Biochemistry – vitamins
+5,Which mechanism best explains the pharmacological action of Doxycycline?,Blocks aminoacyl-tRNA binding to bacterial 30S subunit,Inhibits mycolic acid synthesis,Blocks dopamine D2 receptors,Inhibits bacterial transpeptidases,A,Pharmacology
+5,Which description best matches Antioxidant?,Homogeneous molecular dispersion,Dispersion of two immiscible liquids,Solid particles dispersed in liquid,Retards oxidation,D,Pharmaceutics – terminology
+5,Which disease is associated with Entamoeba histolytica?,Malaria,Amoebiasis,Diphtheria,Cholera,B,Microbiology – organisms
+5,Which drug–class pairing is correct for Phenytoin?,Atypical antipsychotic,Benzimidazole anthelmintic,SSRI,Hydantoin anticonvulsant,D,Pharmacology
+5,What is an emulsion?,A single crystal,A dry powder only,Two immiscible liquids dispersed together,A pure gas,C,General pharmacy
+5,What is the chemical formula of Acetic acid?,CaCl2,CH3COOH,NaCl,H2O,B,Pharmaceutical chemistry
+5,Which characteristic constituent is associated with Clove?,Quinine,Gingerols,Eugenol,Aloin,C,Pharmacognosy – plant constituents
+5,Which drug is best matched to this mechanism: inhibits tubulin polymerization?,Celecoxib,Alendronate,Allopurinol,Colchicine,D,Pharmacology
+5,A hypothetical IV bolus of 200 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,80 L,40 L,20 L,1000 L,B,Pharmaceutical calculations
+5,Which term or structure matches this description: Blood component involved in primary hemostasis?,Small intestine,Right ventricle,Hepatocyte,Platelet,D,Anatomy and physiology
+5,A pharmacy uses 45 units per day. Supplier lead time is 6 days and safety stock is 90 units. What reorder point should be used?,90 units,360 units,270 units,405 units,B,Pharmaceutical calculations
+5,An ideal first-order drug sample contains 120 mg. Its half-life is 2 hours. How much remains after 6 hours?,30 mg,7.5 mg,60 mg,15 mg,D,Pharmaceutical calculations
+5,Which drug–class pairing is correct for Morphine?,Opioid analgesic,Dopamine precursor,Selective COX-2 inhibitor,Tricyclic antidepressant,A,Pharmacology
+5,Which disease is associated with Mycobacterium tuberculosis?,Whooping cough,Tuberculosis,Candidiasis,Malaria,B,Microbiology – organisms
+5,Which term describes the fraction of a dose reaching systemic circulation unchanged?,Potency,Bioavailability,Clearance,Half-life,B,General pharmacy
+5,Which drug–class pairing is correct for Fenofibrate?,Thiazolidinedione,Class III antiarrhythmic,Fibrate,Alpha-glucosidase inhibitor,C,Pharmacology
+5,Which of the following is a characteristic adverse effect or safety concern associated with Oxytocin?,Uterine hyperstimulation,Orthostatic dizziness,Esophageal irritation,Tachyarrhythmia,A,Pharmacology
+5,Which of the following is a characteristic adverse effect or safety concern associated with Acyclovir?,Dizziness,Gingival hyperplasia,Sedation,Crystal nephropathy,D,Pharmacology
+5,A hypothetical prescription specifies 70 mg three times daily for 3 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,66 tablets,21 tablets,126 tablets,63 tablets,D,Pharmaceutical calculations
+5,Which mechanism best explains the pharmacological action of Colchicine?,Alters lysosomal function,Reversibly inhibits cyclooxygenase,Inhibits tubulin polymerization,Reduces uric acid synthesis,C,Pharmacology
+5,Which drug–class pairing is correct for Desmopressin?,Bisphosphonate,Thionamide,Acetylcholinesterase inhibitor,Vasopressin analogue,D,Pharmacology
+5,Which mechanism best explains the pharmacological action of Loperamide?,Reduces intestinal motility via mu receptors,Blocks serotonin 5-HT3 receptors,Increases colonic osmotic water retention,Inhibits bacterial 50S ribosomal translocation,A,Pharmacology
+5,Which receptor is blocked by ondansetron?,5-HT3,D2,Beta-1,H2,A,Pharmacology
+5,Which drug–class pairing is correct for Phenobarbital?,Barbiturate,Benzimidazole anthelmintic,Polyene antifungal,SSRI,A,Pharmacology
+5,Which mechanism best explains the pharmacological action of Levetiracetam?,Binds synaptic vesicle protein 2A,Inhibits parasite microtubule formation,Inhibits norepinephrine and serotonin reuptake,Blocks central dopamine D2 receptors,A,Pharmacology
+5,Which description best matches Mitral valve?,Valve between left atrium and ventricle,Insulin secretion,Blood component involved in primary hemostasis,Major site of nutrient absorption,A,Anatomy and physiology
+5,Which term or structure matches this description: Removal of affected products from distribution?,Recall,Autoclave,FEFO,Formulary,A,Hospital and community pharmacy
+5,Which characteristic constituent is associated with Ginger?,Strychnine,Gingerols,Caffeine,Anethole,B,Pharmacognosy – plant constituents
+5,Which term or structure matches this description: Retards oxidation?,Ointment,Implant,Solution,Antioxidant,D,Pharmaceutics – terminology
+5,"Using alligation, how much of a 16% preparation is required to make 450 g of 8% by mixing with a 4% preparation?",300 g,112.5 g,225 g,150 g,D,Pharmaceutical calculations
+5,How many mL of a 15% w/v stock are needed to prepare 200 mL of a 3% w/v solution by dilution?,100 mL,160 mL,40 mL,1000 mL,C,Pharmaceutical calculations
+5,Which term or structure matches this description: Settling of dispersed particles?,Sedimentation,Filtration,Ointment,Glidant,A,Pharmaceutics – terminology
+5,Which mechanism best explains the pharmacological action of Levothyroxine?,Competitively blocks muscarinic receptors,Provides synthetic T4,Inhibits thyroid hormone synthesis through thyroid peroxidase,Inhibits tubulin polymerization,B,Pharmacology
+5,Which drug–class pairing is correct for Metoclopramide?,Aminopenicillin,Tetracycline,Dopamine antagonist prokinetic,Peripheral opioid agonist,C,Pharmacology
+5,Which term or structure matches this description: Dosage form placed within tissue?,Flocculation,Filtration,Liniment,Implant,D,Pharmaceutics – terminology
+5,Oral dose 150 mg yields AUC 30; IV dose 75 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,75 %,47.5 %,37.5 %,18.75 %,C,Pharmaceutical calculations
+5,Which organ is primarily responsible for gas exchange?,Liver,Pancreas,Kidneys,Lungs,D,General pharmacy
+5,Which drug–class pairing is correct for Atropine?,Uterotonic,Bisphosphonate,Thyroid hormone replacement,Antimuscarinic,D,Pharmacology
+6,An IV infusion of 256 mL is to run over 4 hours with a 15 drops/mL set. What is the calculated rate?,64 drops/min,32 drops/min,8 drops/min,16 drops/min,D,Pharmaceutical calculations
+6,A hypothetical IV bolus of 220 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,88 L,22 L,44 L,1100 L,C,Pharmaceutical calculations
+6,Which drug–class pairing is correct for Ezetimibe?,Class III antiarrhythmic,Biguanide,Cholesterol absorption inhibitor,Indirect anticoagulant,C,Pharmacology
+6,Oral dose 160 mg yields AUC 32; IV dose 80 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,50 %,40 %,80 %,20 %,B,Pharmaceutical calculations
+6,A 160 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,8000 g,6400 g,3200 g,6240 g,B,Pharmaceutical calculations
+6,Which drug is best matched to this mechanism: blocks L-type calcium channels in vascular smooth muscle?,Amlodipine,Digoxin,Verapamil,Mannitol,A,Pharmacology
+6,Which vitamin is required for normal gamma-carboxylation of several clotting factors?,Vitamin C,Vitamin B1,Vitamin D,Vitamin K,D,Biochemistry
+6,Which medicine belongs to the Loop diuretic class?,Salbutamol,Furosemide,Morphine,Fluconazole,B,Pharmacology – drug classes
+6,Which drug is best matched to this mechanism: inhibits viral DNA polymerase after activation?,Phenytoin,Amphotericin B,Isoniazid,Acyclovir,D,Pharmacology
+6,Which description best matches Syrup?,Inhibits microbial growth,Dosage form placed within tissue,Concentrated sweet aqueous oral liquid,Drug enclosed in a shell,C,Pharmaceutics – terminology
+6,What is the chemical formula of Sodium chloride?,NH4Cl,BaSO4,CO2,NaCl,D,Pharmaceutical chemistry
+6,Which description best matches Patient counseling?,Classification by criticality,Classification by movement rate,Explaining safe and appropriate medicine use,Medicines held on a hospital ward,C,Hospital and community pharmacy
+6,Which disease is associated with Clostridium botulinum?,Botulism,Amoebiasis,Tuberculosis,Rabies,A,Microbiology – organisms
+6,What is the chemical formula of Potassium chloride?,CH3COOH,CaCl2,NaHCO3,KCl,D,Pharmaceutical chemistry
+6,Which disease is associated with Giardia duodenalis?,Amoebiasis,Botulism,Giardiasis,Candidiasis,C,Microbiology – organisms
+6,Which drug is best matched to this mechanism: blocks histamine H2 receptors on parietal cells?,Famotidine,Salbutamol,Empagliflozin,Omeprazole,A,Pharmacology
+6,Which drug is best matched to this mechanism: closes beta-cell ATP-sensitive potassium channels?,Glipizide,Sitagliptin,Empagliflozin,Acarbose,A,Pharmacology
+6,Which term or structure matches this description: Parathyroid hormone secretion?,Platelet,Parathyroid gland,Alveolus,Tricuspid valve,B,Anatomy and physiology
+6,Which mechanism best explains the pharmacological action of Propranolol?,Blocks beta-1 and beta-2 receptors,Blocks L-type calcium channels in vascular smooth muscle,Inhibits ADP-mediated platelet activation,Blocks Na-Cl cotransporter,A,Pharmacology
+6,An ideal first-order drug sample contains 128 mg. Its half-life is 3 hours. How much remains after 9 hours?,64 mg,8 mg,16 mg,32 mg,C,Pharmaceutical calculations
+6,How many mL of a 20% w/v stock are needed to prepare 220 mL of a 4% w/v solution by dilution?,176 mL,110 mL,44 mL,1100 mL,C,Pharmaceutical calculations
+6,A hypothetical prescription specifies 80 mg three times daily for 4 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,100 tablets,96 tablets,192 tablets,32 tablets,B,Pharmaceutical calculations
+6,Which medicine belongs to the Statin class?,Simvastatin,Azithromycin,Metronidazole,Acyclovir,A,Pharmacology – drug classes
+6,Which drug–class pairing is correct for Spironolactone?,Nonselective beta blocker,Alpha-1 blocker,Mineralocorticoid antagonist,Non-dihydropyridine calcium channel blocker,C,Pharmacology
+6,Which drug is best matched to this mechanism: enhances GABA-A chloride channel opening frequency?,Terbinafine,Albendazole,Phenytoin,Diazepam,D,Pharmacology
+6,Which description best matches Implant?,Freeze drying,Solid dosage form for rectal insertion,Dosage form placed within tissue,Separation through vaporization and condensation,C,Pharmaceutics – terminology
+6,Which description best matches Batch number?,First expiry first out,Classification by movement rate,Identifier for a production lot,Reduction of pathogenic microorganisms on objects,C,Hospital and community pharmacy
+6,Which term or structure matches this description: Solid preparation dissolved slowly in mouth?,Tablet,Preservative,Capsule,Lozenge,D,Pharmaceutics – terminology
+6,Which drug is best matched to this mechanism: increases parasite membrane calcium permeability?,Albendazole,Fluconazole,Praziquantel,Amphotericin B,C,Pharmacology
+6,Which drug–class pairing is correct for Hydroxychloroquine?,Thionamide,Microtubule inhibitor,Antimalarial immunomodulator,Vasopressin analogue,C,Pharmacology
+6,Which drug is best matched to this mechanism: inhibits mycolic acid synthesis?,Isoniazid,Trimethoprim,Fluconazole,Acyclovir,A,Pharmacology
+6,Which of the following is a characteristic adverse effect or safety concern associated with Ezetimibe?,Gastrointestinal symptoms,Myopathy,Gallstones,Possible pancreatitis,A,Pharmacology
+6,A one-compartment drug has apparent volume 44 L and elimination rate constant 0.2 per hour. Calculate clearance.,220 L/h,8.8 L/h,88 L/h,22 L/h,B,Pharmaceutical calculations
+6,Which characteristic constituent is associated with Ipecac?,Quinine,Aloin,Emetine,Menthol,C,Pharmacognosy – plant constituents
+6,Which description best matches Hepatocyte?,Principal functional cell of liver,Valve between right atrium and ventricle,Functional unit of kidney,Coordinates movement and balance,A,Anatomy and physiology
+6,Which term or structure matches this description: Concentrated sweet aqueous oral liquid?,Syrup,Sieving,Lozenge,Bioavailability,A,Pharmaceutics – terminology
+6,What does IV stand for?,Internal volume,Intraventricular only,Intravenous,Initial value,C,General pharmacy
+6,Which listed natural source is associated with Ephedrine?,Ephedra,Peppermint,Digitalis,Coffee,A,Pharmacognosy – plant constituents
+6,Which vitamin is ascorbic acid?,Vitamin A,Vitamin D,Vitamin K,Vitamin C,D,General pharmacy
+6,Which drug is best matched to this mechanism: potentiates antithrombin activity?,Acarbose,Clonidine,Warfarin,Heparin,D,Pharmacology
+6,Which mechanism best explains the pharmacological action of Adrenaline?,Inhibits osteoclast-mediated bone resorption,Competitively blocks muscarinic receptors,Stimulates alpha and beta adrenoceptors,Increases cardiac contractility via beta-1 signaling,C,Pharmacology
+6,Which drug class increases urine production?,Antacids,Antitussives,Diuretics,Antihistamines,C,General pharmacy
+6,Which mechanism is responsible for benzodiazepine enhancement of GABA-A signaling?,Increased frequency of chloride channel opening,Direct blockade of chloride channels,Activation of NMDA receptors,Inhibition of GABA synthesis,A,Pharmacology
+6,A pharmacy uses 48 units per day. Supplier lead time is 7 days and safety stock is 96 units. What reorder point should be used?,480 units,432 units,96 units,336 units,B,Pharmaceutical calculations
+6,A reversible competitive antagonist is added to an agonist in a receptor experiment. What is expected?,Irreversible receptor destruction,Rightward shift with unchanged achievable maximum,Leftward shift with higher maximum,Reduced maximum with no shift,B,Pharmacology
+6,Which mechanism best explains the pharmacological action of Salbutamol?,Inhibits gastric proton pump,Stimulates beta-2 receptors,Reduces proximal tubular glucose reabsorption,Blocks dopamine D2 receptors,B,Pharmacology
+6,"Using alligation, how much of a 14% preparation is required to make 480 g of 6% by mixing with a 2% preparation?",240 g,120 g,320 g,160 g,D,Pharmaceutical calculations
+6,A drug undergoes extensive first-pass metabolism. Which parameter is most directly reduced after oral administration?,Intrinsic receptor affinity,Renal filtration rate,Bioavailability,Volume of distribution after IV dosing,C,Pharmacology
+6,Which drug–class pairing is correct for Acyclovir?,Benzimidazole anthelmintic,Hydantoin anticonvulsant,Antiviral nucleoside analogue,Allylamine antifungal,C,Pharmacology
+6,Which drug is best matched to this mechanism: converted to dopamine in the CNS?,Celecoxib,Levodopa,Clozapine,Carbidopa,B,Pharmacology
+7,Which description best matches FSN analysis?,Sterilization by saturated steam under pressure,Classification by movement rate,Reduction of pathogenic microorganisms on objects,Temperature controlled storage and transport,B,Hospital and community pharmacy
+7,Which mechanism best explains the pharmacological action of Amiodarone?,Blocks vascular alpha-1 receptors,Inhibits sodium-potassium ATPase,Prolongs cardiac repolarization,Inhibits HMG-CoA reductase,C,Pharmacology
+7,Which characteristic constituent is associated with Digitalis?,Caffeine,Cardiac glycosides,Piperine,Reserpine,B,Pharmacognosy – plant constituents
+7,Which pathway generates lactate from glucose when oxygen availability is limited?,Anaerobic glycolysis,Beta oxidation,Gluconeogenesis exclusively,Urea cycle,A,Biochemistry
+7,Which drug is best matched to this mechanism: inhibits parasite microtubule formation?,Acyclovir,Phenobarbital,Albendazole,Carbamazepine,C,Pharmacology
+7,Which mechanism best explains the pharmacological action of Rifampicin?,Inhibits bacterial DNA-dependent RNA polymerase,Inhibits viral DNA polymerase after activation,Blocks aminoacyl-tRNA binding to bacterial 30S subunit,Forms reactive intermediates that damage microbial DNA,A,Pharmacology
+7,An IV infusion of 340 mL is to run over 5 hours with a 15 drops/mL set. What is the calculated rate?,34 drops/min,68 drops/min,8.5 drops/min,17 drops/min,D,Pharmaceutical calculations
+7,Which organism causes gonorrhea?,Neisseria gonorrhoeae,Clostridium tetani,Corynebacterium diphtheriae,Entamoeba histolytica,A,Microbiology – organisms
+7,An ideal first-order drug sample contains 136 mg. Its half-life is 4 hours. How much remains after 12 hours?,17 mg,68 mg,8.5 mg,34 mg,A,Pharmaceutical calculations
+7,"Using alligation, how much of a 15% preparation is required to make 510 g of 7% by mixing with a 3% preparation?",127.5 g,340 g,170 g,255 g,C,Pharmaceutical calculations
+7,Which characteristic constituent is associated with Nux vomica?,Eugenol,Glycyrrhizin,Strychnine,Cascarosides,C,Pharmacognosy – plant constituents
+7,Which mechanism best explains the pharmacological action of Digoxin?,Increases nitric oxide signaling,Inhibits sodium-potassium ATPase,Potentiates antithrombin activity,Blocks vascular alpha-1 receptors,B,Pharmacology
+7,Which term or structure matches this description: Drug enclosed in a shell?,Solution,Capsule,Emulsion,Antioxidant,B,Pharmaceutics – terminology
+7,How many mL of a 25% w/v stock are needed to prepare 240 mL of a 5% w/v solution by dilution?,48 mL,120 mL,192 mL,1200 mL,A,Pharmaceutical calculations
+7,Which medicine belongs to the Biguanide class?,Metformin,Furosemide,Amoxicillin,Ceftriaxone,A,Pharmacology – drug classes
+7,What is the chemical formula of Zinc sulfate?,ZnSO4,Mg(OH)2,NH4Cl,Al(OH)3,A,Pharmaceutical chemistry
+7,Which drug is best matched to this mechanism: preferentially inhibits cyclooxygenase-2?,Celecoxib,Fluoxetine,Levothyroxine,Allopurinol,A,Pharmacology
+7,What is the SI unit of mass?,Second,Metre,Kilogram,Litre,C,General pharmacy
+7,Which description best matches Platelet?,Site of pulmonary gas exchange,Central regulation of body temperature,Principal functional cell of liver,Blood component involved in primary hemostasis,D,Anatomy and physiology
+7,Which drug is best matched to this mechanism: reduces central sympathetic outflow?,Amiodarone,Clonidine,Prazosin,Clopidogrel,B,Pharmacology
+7,Which description best matches Suspension?,Dosage form for vaginal insertion,Homogeneous molecular dispersion,Solid particles dispersed in liquid,Solid preparation dissolved slowly in mouth,C,Pharmaceutics – terminology
+7,Which of the following is a characteristic adverse effect or safety concern associated with Acarbose?,Possible pancreatitis,Fluid retention,Genital mycotic infection,Flatulence,D,Pharmacology
+7,Which mechanism best explains the pharmacological action of Fenofibrate?,Potentiates antithrombin activity,Activates PPAR-alpha,Delays intestinal carbohydrate digestion,Activates PPAR-gamma,B,Pharmacology
+7,Which description best matches Elixir?,Retards oxidation,Separation through vaporization and condensation,Dosage form for vaginal insertion,Sweetened hydroalcoholic oral liquid,D,Pharmaceutics – terminology
+7,Which drug is best matched to this mechanism: binds ergosterol and forms membrane pores?,Amphotericin B,Rifampicin,Fluconazole,Trimethoprim,A,Pharmacology
+7,Which mechanism best explains the pharmacological action of Isoniazid?,Causes misreading of bacterial mRNA,Blocks aminoacyl-tRNA binding to bacterial 30S subunit,Inhibits mycolic acid synthesis,Inhibits bacterial dihydrofolate reductase,C,Pharmacology
+7,A patient taking enalapril develops a persistent dry cough. Which mediator is most implicated?,Histamine,Aldosterone,Dopamine,Bradykinin,D,Pharmacology
+7,A hypothetical IV bolus of 240 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,96 L,1200 L,48 L,24 L,C,Pharmaceutical calculations
+7,Which description best matches Adrenal medulla?,Pumps blood into pulmonary artery,Principal functional cell of liver,Catecholamine secretion,Valve between right atrium and ventricle,C,Anatomy and physiology
+7,A 170 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,6800 g,3400 g,6630 g,8500 g,A,Pharmaceutical calculations
+7,Which of the following is a characteristic adverse effect or safety concern associated with Colchicine?,Gastrointestinal bleeding,Diarrhea,Nausea in combination therapy,Dilutional hyponatremia,B,Pharmacology
+7,Which of the following is a characteristic adverse effect or safety concern associated with Budesonide?,Oral candidiasis,Dry mouth,Hypomagnesemia with prolonged use,Fluid retention,A,Pharmacology
+7,Which mechanism best explains the pharmacological action of Neostigmine?,Reduces acetylcholine breakdown,Inhibits thyroid hormone synthesis through thyroid peroxidase,Stimulates renal V2 receptors,Provides synthetic T4,A,Pharmacology
+7,Which term or structure matches this description: End of labeled shelf life?,Autoclave,Batch number,Aseptic technique,Expiry date,D,Hospital and community pharmacy
+7,Oral dose 170 mg yields AUC 34; IV dose 85 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,21.25 %,52.5 %,85 %,42.5 %,D,Pharmaceutical calculations
+7,Which drug is best matched to this mechanism: activates PPAR-gamma?,Ipratropium,Pioglitazone,Atorvastatin,Empagliflozin,B,Pharmacology
+7,Which of the following is a characteristic adverse effect or safety concern associated with Phenytoin?,Hyponatremia,Gingival hyperplasia,Anticholinergic effects,Severe neutropenia,B,Pharmacology
+7,Which drug class includes Diazepam?,Nitroimidazole,Macrolide antibiotic,Benzodiazepine,Thiazide diuretic,C,Pharmacology – drug classes
+7,Which drug–class pairing is correct for Celecoxib?,Selective COX-2 inhibitor,Amide local anesthetic,SSRI,Peripheral decarboxylase inhibitor,A,Pharmacology
+7,A hypothetical prescription specifies 90 mg three times daily for 5 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,140 tablets,135 tablets,270 tablets,45 tablets,B,Pharmaceutical calculations
+7,Which compound has formula Al(OH)3?,Calcium carbonate,Aluminium hydroxide,Sodium hydroxide,Carbon dioxide,B,Pharmaceutical chemistry
+7,Which term describes a condition in which a medicine should not be used?,Bioavailability,Contraindication,Dose,Indication,B,General pharmacy
+7,A pharmacy uses 51 units per day. Supplier lead time is 8 days and safety stock is 102 units. What reorder point should be used?,102 units,408 units,510 units,561 units,C,Pharmaceutical calculations
+7,Tablet powder adheres to punch faces during compression. Which defect is most likely?,Sticking,Capping,Mottling,Double impression,A,Pharmaceutics
+7,Which of the following is a characteristic adverse effect or safety concern associated with Ibuprofen?,CNS toxicity at excessive levels,Gastrointestinal bleeding,Sexual dysfunction,Respiratory depression,B,Pharmacology
+7,Which drug is best matched to this mechanism: blocks beta-1 and beta-2 receptors?,Prazosin,Digoxin,Amlodipine,Propranolol,D,Pharmacology
+7,Which drug is best matched to this mechanism: reduces proximal tubular glucose reabsorption?,Famotidine,Sitagliptin,Empagliflozin,Montelukast,C,Pharmacology
+7,A one-compartment drug has apparent volume 48 L and elimination rate constant 0.2 per hour. Calculate clearance.,9.6 L/h,240 L/h,96 L/h,24 L/h,A,Pharmaceutical calculations
+7,Which vitamin deficiency causes scurvy?,Vitamin K,Vitamin A,Vitamin C,Vitamin D,C,General pharmacy
+7,Which organism causes typhoid fever?,Rabies virus,Salmonella Typhi,Neisseria gonorrhoeae,Mycobacterium tuberculosis,B,Microbiology – organisms
+8,A hypothetical IV bolus of 260 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,26 L,1300 L,52 L,104 L,C,Pharmaceutical calculations
+8,"Using alligation, how much of a 16% preparation is required to make 540 g of 8% by mixing with a 4% preparation?",180 g,270 g,360 g,135 g,A,Pharmaceutical calculations
+8,Which drug–class pairing is correct for Amlodipine?,Dihydropyridine calcium channel blocker,Osmotic diuretic,Alpha-1 blocker,Non-dihydropyridine calcium channel blocker,A,Pharmacology
+8,Which medicine belongs to the NSAID class?,Fluoxetine,Ipratropium,Ibuprofen,Diazepam,C,Pharmacology – drug classes
+8,Which of the following is a characteristic adverse effect or safety concern associated with Mannitol?,Volume overload,First-dose orthostatic hypotension,Rebound hypertension after abrupt withdrawal,Peripheral edema,A,Pharmacology
+8,Which vitamin deficiency is associated with night blindness?,Vitamin B3,Vitamin A,Vitamin B12,Vitamin K,B,Biochemistry – vitamins
+8,Which mechanism best explains the pharmacological action of Lactulose?,Blocks dopamine D2 receptors,Inhibits bacterial dihydrofolate reductase,Inhibits gastric proton pump,Increases colonic osmotic water retention,D,Pharmacology
+8,Which drug class includes Amlodipine?,Opioid analgesic,Benzimidazole anthelmintic,Penicillin antibiotic,Calcium channel blocker,D,Pharmacology – drug classes
+8,Which drug class includes Allopurinol?,Statin,Benzimidazole anthelmintic,Calcium channel blocker,Xanthine oxidase inhibitor,D,Pharmacology – drug classes
+8,Which process removes water from frozen material primarily by sublimation?,Lyophilization,Steam distillation,Sedimentation,Wet granulation,A,Pharmaceutics
+8,Which term or structure matches this description: Explaining safe and appropriate medicine use?,Patient counseling,Cold chain,Aseptic technique,Confidentiality,A,Hospital and community pharmacy
+8,What happens to sedimentation velocity when particle radius doubles under Stokes law conditions?,It halves,It increases fourfold,It remains constant,It doubles,B,Pharmaceutics
+8,Which cells carry oxygen in blood?,Neutrophils,Platelets,Red blood cells,Lymphocytes,C,General pharmacy
+8,Which description best matches Filtration?,Separation using porous medium,Retards oxidation,Greasy semisolid preparation,Drug enclosed in a shell,A,Pharmaceutics – terminology
+8,What is the chemical formula of Hydrogen peroxide?,ZnSO4,H2O2,NaCl,HCl,B,Pharmaceutical chemistry
+8,Which drug–class pairing is correct for Nitroglycerin?,Nonselective beta blocker,Organic nitrate,Vitamin K antagonist,Central alpha-2 agonist,B,Pharmacology
+8,A 180 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,7020 g,3600 g,7200 g,9000 g,C,Pharmaceutical calculations
+8,Which drug–class pairing is correct for Sildenafil?,Bisphosphonate,PDE5 inhibitor,Prostaglandin E1 analogue,Predominantly beta-1 agonist,B,Pharmacology
+8,Which drug–class pairing is correct for Montelukast?,Alpha-glucosidase inhibitor,Inhaled glucocorticoid,H2 receptor antagonist,Leukotriene receptor antagonist,D,Pharmacology
+8,Which drug is best matched to this mechanism: reduces gastric acid secretion and promotes mucosal protection?,Misoprostol,Adrenaline,Pilocarpine,Tamsulosin,A,Pharmacology
+8,Which drug is best matched to this mechanism: inhibits bacterial 50S ribosomal translocation?,Ondansetron,Trimethoprim,Amoxicillin,Azithromycin,D,Pharmacology
+8,Which drug–class pairing is correct for Acarbose?,Sulfonylurea,Biguanide,DPP-4 inhibitor,Alpha-glucosidase inhibitor,D,Pharmacology
+8,An IV infusion of 144 mL is to run over 2 hours with a 15 drops/mL set. What is the calculated rate?,9 drops/min,36 drops/min,18 drops/min,72 drops/min,C,Pharmaceutical calculations
+8,How many mL of a 10% w/v stock are needed to prepare 260 mL of a 2% w/v solution by dilution?,208 mL,52 mL,130 mL,1300 mL,B,Pharmaceutical calculations
+8,Which drug class neutralizes gastric acid?,Antivirals,Anticoagulants,Antacids,Antibiotics,C,General pharmacy
+8,Which drug–class pairing is correct for Neostigmine?,Adrenergic agonist,5-alpha reductase inhibitor,Antimuscarinic,Acetylcholinesterase inhibitor,D,Pharmacology
+8,Which drug is best matched to this mechanism: suppresses airway inflammatory gene expression?,Sitagliptin,Budesonide,Loperamide,Ondansetron,B,Pharmacology
+8,Which characteristic constituent is associated with Colchicum?,Colchicine,Aloin,Sennosides,Anethole,A,Pharmacognosy – plant constituents
+8,Which listed natural source is associated with Strychnine?,Fennel,Ipecac,Nux vomica,Coffee,C,Pharmacognosy – plant constituents
+8,A pharmacy uses 54 units per day. Supplier lead time is 5 days and safety stock is 108 units. What reorder point should be used?,108 units,432 units,270 units,378 units,D,Pharmaceutical calculations
+8,Which term or structure matches this description: Compressed solid dosage form?,Tablet,Bioavailability,Liniment,Distillation,A,Pharmaceutics – terminology
+8,Which substance is a common tablet lubricant?,Ethanol,Water,Magnesium stearate,Sucrose solution,C,General pharmacy
+8,Which term or structure matches this description: Stores and concentrates bile?,Neuron,Bone marrow,Hypothalamus,Gallbladder,D,Anatomy and physiology
+8,Which disease is associated with Bordetella pertussis?,Whooping cough,Tuberculosis,Malaria,Gonorrhea,A,Microbiology – organisms
+8,Which mechanism best explains the pharmacological action of Oxytocin?,Activates uterine oxytocin receptors,Stimulates alpha and beta adrenoceptors,Increases cardiac contractility via beta-1 signaling,Blocks peripheral histamine H1 receptors,A,Pharmacology
+8,Which of the following is a characteristic adverse effect or safety concern associated with Glipizide?,Gastrointestinal intolerance,Heparin-induced thrombocytopenia,Possible pancreatitis,Hypoglycemia,D,Pharmacology
+8,Oral dose 180 mg yields AUC 36; IV dose 90 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,22.5 %,45 %,55 %,90 %,B,Pharmaceutical calculations
+8,A hypothetical prescription specifies 100 mg three times daily for 6 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,180 tablets,60 tablets,360 tablets,186 tablets,A,Pharmaceutical calculations
+8,Which mechanism best explains the pharmacological action of Haloperidol?,Inhibits serotonin reuptake transporter,Enhances GABA-A chloride channel opening frequency,Blocks central dopamine D2 receptors,Reduces peripheral levodopa conversion,C,Pharmacology
+8,Which description best matches Pancreatic alpha cell?,Insulin secretion,Glucagon secretion,Stores and concentrates bile,Central regulation of body temperature,B,Anatomy and physiology
+8,Which drug is best matched to this mechanism: inhibits bacterial dihydrofolate reductase?,Isoniazid,Doxycycline,Azithromycin,Trimethoprim,D,Pharmacology
+8,Two batches of the same drug expire on different dates. Which stock rotation principle should be used?,LIFO,FEFO,Highest price first,Random issue,B,Hospital and community pharmacy
+8,A one-compartment drug has apparent volume 52 L and elimination rate constant 0.2 per hour. Calculate clearance.,26 L/h,10.4 L/h,260 L/h,104 L/h,B,Pharmaceutical calculations
+8,Which mechanism best explains the pharmacological action of Pilocarpine?,Stimulates muscarinic receptors,Stimulates alpha and beta adrenoceptors,Inhibits thyroid hormone synthesis through thyroid peroxidase,Stimulates renal V2 receptors,A,Pharmacology
+8,What is the chemical formula of Aluminium hydroxide?,Al(OH)3,NH4Cl,KCl,CaCl2,A,Pharmaceutical chemistry
+8,Which organism causes syphilis?,Clostridium botulinum,Treponema pallidum,Rabies virus,Corynebacterium diphtheriae,B,Microbiology – organisms
+8,An ideal first-order drug sample contains 144 mg. Its half-life is 5 hours. How much remains after 15 hours?,9 mg,36 mg,18 mg,72 mg,C,Pharmaceutical calculations
+8,Which of the following is a characteristic adverse effect or safety concern associated with Montelukast?,Fluid retention,Neuropsychiatric reactions,Flatulence,Genital mycotic infection,B,Pharmacology
+8,Which mechanism best explains the pharmacological action of Prazosin?,Blocks aldosterone receptor,Inhibits vitamin K epoxide reductase,Blocks vascular alpha-1 receptors,Increases nitric oxide signaling,C,Pharmacology
+8,Which drug–class pairing is correct for Loperamide?,Tetracycline,Peripheral opioid agonist,Aminopenicillin,Proton pump inhibitor,B,Pharmacology
+9,Which term or structure matches this description: Valve between left atrium and ventricle?,Hepatocyte,Parathyroid gland,Mitral valve,Thyroid follicular cell,C,Anatomy and physiology
+9,Oral dose 190 mg yields AUC 38; IV dose 95 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,95 %,23.75 %,47.5 %,57.5 %,C,Pharmaceutical calculations
+9,Which mechanism best explains the pharmacological action of Glipizide?,Activates PPAR-gamma,Delays intestinal carbohydrate digestion,Closes beta-cell ATP-sensitive potassium channels,Activates PPAR-alpha,C,Pharmacology
+9,Which description best matches Comminution?,Fraction reaching systemic circulation unchanged,Time for concentration to fall by half,Particle size reduction,Dosage form for vaginal insertion,C,Pharmaceutics – terminology
+9,Which drug–class pairing is correct for Lidocaine?,Tricyclic antidepressant,Xanthine oxidase inhibitor,Thionamide,Amide local anesthetic,D,Pharmacology
+9,Which of the following is a characteristic adverse effect or safety concern associated with Praziquantel?,Optic neuritis,Dizziness,Hepatic injury,Behavioral changes,B,Pharmacology
+9,A hypothetical IV bolus of 280 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,1400 L,56 L,28 L,112 L,B,Pharmaceutical calculations
+9,A hypothetical prescription specifies 110 mg three times daily for 7 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,77 tablets,462 tablets,238 tablets,231 tablets,D,Pharmaceutical calculations
+9,Which bacterial form is particularly resistant to routine disinfection?,Flagellum,Vegetative cell,Endospore,Capsule alone,C,Microbiology
+9,Which drug is best matched to this mechanism: binds synaptic vesicle protein 2A?,Clozapine,Carbidopa,Praziquantel,Levetiracetam,D,Pharmacology
+9,Which drug inhibits xanthine oxidase?,Colchicine,Allopurinol,Prednisolone,Probenecid,B,Pharmacology
+9,Which drug is best matched to this mechanism: delays intestinal carbohydrate digestion?,Heparin,Empagliflozin,Acarbose,Pioglitazone,C,Pharmacology
+9,An IV infusion of 228 mL is to run over 3 hours with a 15 drops/mL set. What is the calculated rate?,76 drops/min,38 drops/min,19 drops/min,9.5 drops/min,C,Pharmaceutical calculations
+9,Which term or structure matches this description: Protecting private patient information?,Confidentiality,Cold chain,Batch number,Recall,A,Hospital and community pharmacy
+9,Which of the following is a characteristic adverse effect or safety concern associated with Fluconazole?,Hepatic enzyme elevation,Orange discoloration of body fluids,Nephrotoxicity,Hepatic injury,D,Pharmacology
+9,Which mechanism best explains the pharmacological action of Desmopressin?,Inhibits thyroid hormone synthesis through thyroid peroxidase,Stimulates renal V2 receptors,Stimulates muscarinic receptors,Blocks peripheral histamine H1 receptors,B,Pharmacology
+9,Which enzyme is responsible for breaking down starch in saliva?,Trypsin,Pepsin,Lipase,Amylase,D,Biochemistry
+9,Which drug is best matched to this mechanism: blocks Na-Cl cotransporter?,Verapamil,Spironolactone,Amlodipine,Hydrochlorothiazide,D,Pharmacology
+9,An ideal first-order drug sample contains 152 mg. Its half-life is 6 hours. How much remains after 18 hours?,76 mg,9.5 mg,19 mg,38 mg,C,Pharmaceutical calculations
+9,A pharmacy uses 57 units per day. Supplier lead time is 6 days and safety stock is 114 units. What reorder point should be used?,342 units,114 units,456 units,513 units,C,Pharmaceutical calculations
+9,Which drug–class pairing is correct for Metronidazole?,Tetracycline,Antifolate antibacterial,Antimycobacterial agent,Nitroimidazole,D,Pharmacology
+9,Which drug class reduces fever?,Diuretics,Antacids,Antifungals,Antipyretics,D,General pharmacy
+9,Which mechanism best explains the pharmacological action of Famotidine?,Inhibits gastric proton pump,Stimulates beta-2 receptors,Blocks serotonin 5-HT3 receptors,Blocks histamine H2 receptors on parietal cells,D,Pharmacology
+9,Which mineral is central to hemoglobin?,Sodium,Potassium,Iodine,Iron,D,General pharmacy
+9,Which characteristic constituent is associated with Fennel?,Piperine,Anethole,Sennosides,Glycyrrhizin,B,Pharmacognosy – plant constituents
+9,Which term or structure matches this description: Dispersion of two immiscible liquids?,Solution,Emulsion,Suppository,Comminution,B,Pharmaceutics – terminology
+9,Which description best matches Small intestine?,Pumps blood into pulmonary artery,Major site of adult blood cell formation,Major site of nutrient absorption,Catecholamine secretion,C,Anatomy and physiology
+9,Which drug is best matched to this mechanism: inhibits norepinephrine and serotonin reuptake?,Levodopa,Clozapine,Levetiracetam,Amitriptyline,D,Pharmacology
+9,Which drug–class pairing is correct for Levodopa?,Dopamine precursor,Dibenzazepine anticonvulsant,Amide local anesthetic,Xanthine oxidase inhibitor,A,Pharmacology
+9,Which pH is neutral at 25 degrees Celsius?,5,7,2,12,B,General pharmacy
+9,"Using alligation, how much of a 14% preparation is required to make 570 g of 6% by mixing with a 2% preparation?",285 g,190 g,142.5 g,380 g,B,Pharmaceutical calculations
+9,Which compound has formula NaCl?,Hydrogen peroxide,Calcium carbonate,Zinc sulfate,Sodium chloride,D,Pharmaceutical chemistry
+9,Which drug class includes Lidocaine?,SSRI,Amide local anesthetic,Thyroid hormone,Parenteral anticoagulant,B,Pharmacology – drug classes
+9,Which description best matches Pharmacovigilance?,First expiry first out,Explaining safe and appropriate medicine use,Comparison of medication lists across transitions,Detection and prevention of adverse medicine effects,D,Hospital and community pharmacy
+9,Which compound has formula CaCO3?,Hydrogen peroxide,Calcium carbonate,Carbon dioxide,Sodium chloride,B,Pharmaceutical chemistry
+9,Which drug–class pairing is correct for Dobutamine?,Muscarinic agonist,Predominantly beta-1 agonist,Uterotonic,Adrenergic agonist,B,Pharmacology
+9,Which drug is best matched to this mechanism: activates uterine oxytocin receptors?,Alendronate,Atropine,Oxytocin,Pilocarpine,C,Pharmacology
+9,A 190 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,3800 g,9500 g,7600 g,7410 g,C,Pharmaceutical calculations
+9,How many mL of a 15% w/v stock are needed to prepare 280 mL of a 3% w/v solution by dilution?,1400 mL,140 mL,224 mL,56 mL,D,Pharmaceutical calculations
+9,Which structure is targeted by beta-lactam antibiotics?,Viral capsid assembly,Human ribosomes,Fungal ergosterol synthesis,Peptidoglycan cell wall synthesis,D,Microbiology
+9,Which of the following is a characteristic adverse effect or safety concern associated with Adrenaline?,Diarrhea,Tachycardia,Tachyarrhythmia,Esophageal irritation,C,Pharmacology
+9,Which drug is best matched to this mechanism: activates mu opioid receptors?,Haloperidol,Morphine,Levodopa,Allopurinol,B,Pharmacology
+9,Which mechanism best explains the pharmacological action of Ipratropium?,Activates PPAR-gamma,Delays intestinal carbohydrate digestion,Reduces proximal tubular glucose reabsorption,Blocks airway muscarinic receptors,D,Pharmacology
+9,Which drug–class pairing is correct for Praziquantel?,Anthelmintic,Antimycobacterial arabinosyl transferase inhibitor,Dibenzazepine anticonvulsant,Hydantoin anticonvulsant,A,Pharmacology
+9,Which of the following is a characteristic adverse effect or safety concern associated with Fenofibrate?,Heparin-induced thrombocytopenia,Thyroid dysfunction,Gallstones,Genital mycotic infection,C,Pharmacology
+9,An emulsion separates into two distinct phases and cannot be restored by shaking. What is this called?,Flocculation,Creaming,Sedimentation alone,Cracking,D,Pharmaceutics
+9,Which test measures the rate at which a drug enters solution from a tablet?,Dissolution,Weight variation,Friability,Hardness,A,Pharmaceutics
+9,A one-compartment drug has apparent volume 56 L and elimination rate constant 0.2 per hour. Calculate clearance.,112 L/h,280 L/h,11.2 L/h,28 L/h,C,Pharmaceutical calculations
+9,Which medicine belongs to the H1 antihistamine class?,Amoxicillin,Amitriptyline,Cetirizine,Spironolactone,C,Pharmacology – drug classes
+9,Which characteristic constituent is associated with Cascara?,Sennosides,Cascarosides,Colchicine,Emetine,B,Pharmacognosy – plant constituents
+10,Which term or structure matches this description: Separation through vaporization and condensation?,Syrup,Distillation,Half-life,Glidant,B,Pharmaceutics – terminology
+10,A hypothetical IV bolus of 300 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,1500 L,30 L,120 L,60 L,D,Pharmaceutical calculations
+10,Which drug–class pairing is correct for Famotidine?,SGLT2 inhibitor,Dopamine antagonist prokinetic,H2 receptor antagonist,Osmotic laxative,C,Pharmacology
+10,Which vitamin deficiency is associated with scurvy?,Vitamin C,Vitamin D,Vitamin A,Vitamin B1,A,Biochemistry – vitamins
+10,Which listed natural source is associated with Anethole?,Ginger,Colchicum,Fennel,Coffee,C,Pharmacognosy – plant constituents
+10,Which of the following is a characteristic adverse effect or safety concern associated with Acetazolamide?,Metabolic acidosis,Urinary retention,Bradycardia,Hypotension with nitrates,A,Pharmacology
+10,A hypothetical prescription specifies 120 mg three times daily for 3 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,216 tablets,108 tablets,111 tablets,36 tablets,B,Pharmaceutical calculations
+10,An IV infusion of 320 mL is to run over 4 hours with a 15 drops/mL set. What is the calculated rate?,80 drops/min,10 drops/min,40 drops/min,20 drops/min,D,Pharmaceutical calculations
+10,Which drug is best matched to this mechanism: inhibits osteoclast-mediated bone resorption?,Alendronate,Atropine,Pilocarpine,Methotrexate,A,Pharmacology
+10,Which process reduces particle size using a mortar and pestle?,Distillation,Decantation,Sublimation,Trituration,D,General pharmacy
+10,"Using alligation, how much of a 15% preparation is required to make 600 g of 7% by mixing with a 3% preparation?",200 g,400 g,300 g,150 g,A,Pharmaceutical calculations
+10,Which mechanism best explains the pharmacological action of Fluconazole?,Inhibits bacterial dihydrofolate reductase,Inhibits fungal 14-alpha-demethylase,Inhibits parasite microtubule formation,Interferes with arabinogalactan synthesis,B,Pharmacology
+10,Which listed natural source is associated with Quinine?,Cascara,Colchicum,Cinchona,Liquorice,C,Pharmacognosy – plant constituents
+10,Which mechanism best explains the pharmacological action of Montelukast?,Blocks airway muscarinic receptors,Delays intestinal carbohydrate digestion,Inhibits gastric proton pump,Blocks cysteinyl leukotriene type 1 receptor,D,Pharmacology
+10,Which description best matches Neuron?,Functional cell of nervous system,Insulin secretion,Valve between right atrium and ventricle,Catecholamine secretion,A,Anatomy and physiology
+10,Which drug is best matched to this mechanism: slows AV nodal conduction?,Propranolol,Verapamil,Clopidogrel,Amlodipine,B,Pharmacology
+10,What is the chemical formula of Ammonium chloride?,NH4Cl,CO2,NaOH,C6H12O6,A,Pharmaceutical chemistry
+10,How many mL of a 20% w/v stock are needed to prepare 300 mL of a 4% w/v solution by dilution?,150 mL,240 mL,60 mL,1500 mL,C,Pharmaceutical calculations
+10,A pharmacy uses 60 units per day. Supplier lead time is 7 days and safety stock is 120 units. What reorder point should be used?,600 units,420 units,120 units,540 units,D,Pharmaceutical calculations
+10,A one-compartment drug has apparent volume 60 L and elimination rate constant 0.2 per hour. Calculate clearance.,120 L/h,300 L/h,12 L/h,30 L/h,C,Pharmaceutical calculations
+10,Which drug–class pairing is correct for Fluconazole?,Triazole antifungal,Antifolate antibacterial,Antimycobacterial agent,Antiviral nucleoside analogue,A,Pharmacology
+10,A 200 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,10000 g,7800 g,8000 g,4000 g,C,Pharmaceutical calculations
+10,Which organism causes leishmaniasis?,Salmonella Typhi,Neisseria gonorrhoeae,Plasmodium,Leishmania,D,Microbiology – organisms
+10,Which mechanism best explains the pharmacological action of Lidocaine?,Preferentially inhibits cyclooxygenase-2,Inhibits dihydrofolate reductase,Blocks voltage-gated sodium channels,Inhibits tubulin polymerization,C,Pharmacology
+10,Which drug–class pairing is correct for Amiodarone?,Fibrate,Class III antiarrhythmic,Organic nitrate,Vitamin K antagonist,B,Pharmacology
+10,Which drug–class pairing is correct for Amitriptyline?,SV2A ligand,Tricyclic antidepressant,Atypical antipsychotic,Amide local anesthetic,B,Pharmacology
+10,A weak acid is placed in a solution with pH well above its pKa. Which form predominates?,Ionized conjugate base,Neutral salt crystal only,Free proton,Unionized acid,A,Pharmaceutical chemistry
+10,Which compound is common table salt?,CaCO3,NaCl,NaOH,KCl,B,General pharmacy
+10,Which description best matches Floor stock?,Reduction of pathogenic microorganisms on objects,Detection and prevention of adverse medicine effects,Temperature controlled storage and transport,Medicines held on a hospital ward,D,Hospital and community pharmacy
+10,Which cardiac structure normally initiates the heartbeat?,Purkinje fibers,Aortic valve,Sinoatrial node,Atrioventricular valve,C,Anatomy and physiology
+10,Which medicine belongs to the Aldosterone antagonist class?,Morphine,Losartan,Heparin,Spironolactone,D,Pharmacology – drug classes
+10,Which mechanism best explains the pharmacological action of Atropine?,Reduces gastric acid secretion and promotes mucosal protection,Competitively blocks muscarinic receptors,Increases cardiac contractility via beta-1 signaling,Provides synthetic T4,B,Pharmacology
+10,Which term or structure matches this description: Improves powder flow?,Homogenization,Glidant,Disintegrant,Gel,B,Pharmaceutics – terminology
+10,Which mechanism best explains the pharmacological action of Phenytoin?,Stabilizes inactivated voltage-gated sodium channels,Prolongs GABA-A chloride channel opening duration,Inhibits fungal squalene epoxidase,Blocks central dopamine D2 receptors,A,Pharmacology
+10,What is pharmacodynamics concerned with?,Drug effects on the body,Tablet shape,Drug storage only,Drug transport only,A,General pharmacy
+10,Which drug–class pairing is correct for Methotrexate?,Vasopressin analogue,NSAID,Antimetabolite,Bisphosphonate,C,Pharmacology
+10,Which medicine belongs to the 5-HT3 antagonist class?,Ondansetron,Metronidazole,Diazepam,Gentamicin,A,Pharmacology – drug classes
+10,Which disease is associated with Corynebacterium diphtheriae?,Gonorrhea,Whooping cough,Diphtheria,Tuberculosis,C,Microbiology – organisms
+10,Which of the following is a characteristic adverse effect or safety concern associated with Levetiracetam?,Behavioral changes,Sedation,Dizziness,Hyponatremia,A,Pharmacology
+10,Which drug–class pairing is correct for Ondansetron?,5-HT3 antagonist,Tetracycline,Dopamine antagonist prokinetic,Inhaled glucocorticoid,A,Pharmacology
+10,Oral dose 200 mg yields AUC 40; IV dose 100 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,25 %,50 %,60 %,100 %,B,Pharmaceutical calculations
+10,Which method is most suitable for sterilizing a heat-sensitive solution that can pass through a membrane?,Dry heat oven,Direct flaming,Sterilizing-grade membrane filtration,Boiling alone,C,Pharmaceutics
+10,Which mechanism best explains the pharmacological action of Spironolactone?,Reduces central sympathetic outflow,Blocks aldosterone receptor,Inhibits ADP-mediated platelet activation,Blocks L-type calcium channels in vascular smooth muscle,B,Pharmacology
+10,Which drug–class pairing is correct for Diazepam?,Dibenzazepine anticonvulsant,SV2A ligand,Polyene antifungal,Benzodiazepine,D,Pharmacology
+10,An ideal first-order drug sample contains 160 mg. Its half-life is 2 hours. How much remains after 6 hours?,20 mg,40 mg,10 mg,80 mg,A,Pharmaceutical calculations
+10,Which drug class includes Furosemide?,Loop diuretic,Macrolide antibiotic,H1 antihistamine,P2Y12 inhibitor,A,Pharmacology – drug classes
+10,Which excipient function is primarily required to promote tablet breakup after ingestion?,Coloring,Sweetening,Lubrication,Disintegration,D,Pharmaceutics
+10,Which drug–class pairing is correct for Furosemide?,Thiazide diuretic,Non-dihydropyridine calcium channel blocker,Loop diuretic,Osmotic diuretic,C,Pharmacology
+10,Which description best matches Disinfection?,Reduction of pathogenic microorganisms on objects,Classification by movement rate,Detection and prevention of adverse medicine effects,Stock isolated pending quality decision,A,Hospital and community pharmacy
+10,Which drug–class pairing is correct for Fluoxetine?,Dopamine precursor,Hydantoin anticonvulsant,SSRI,SV2A ligand,C,Pharmacology
+11,What is the chemical formula of Calcium chloride?,HCl,KMnO4,CaCl2,Mg(OH)2,C,Pharmaceutical chemistry
+11,Which description best matches Lozenge?,Solid preparation dissolved slowly in mouth,Solid particles dispersed in liquid,Dosage form placed within tissue,Dispersion of two immiscible liquids,A,Pharmaceutics – terminology
+11,Which term or structure matches this description: Insulin secretion?,Erythrocyte,Tricuspid valve,Small intestine,Pancreatic beta cell,D,Anatomy and physiology
+11,An ideal first-order drug sample contains 168 mg. Its half-life is 3 hours. How much remains after 9 hours?,84 mg,10.5 mg,42 mg,21 mg,D,Pharmaceutical calculations
+11,Which mechanism best explains the pharmacological action of Furosemide?,Blocks Na-K-2Cl cotransporter,Inhibits sodium-potassium ATPase,Inhibits ADP-mediated platelet activation,Blocks aldosterone receptor,A,Pharmacology
+11,Which of the following is a characteristic adverse effect or safety concern associated with Digoxin?,Arrhythmia in toxicity,First-dose orthostatic hypotension,Peripheral edema,Bronchospasm,A,Pharmacology
+11,What is a suspension?,A gas only,Insoluble solid particles dispersed in liquid,A pure solvent,A molecular solution only,B,General pharmacy
+11,Which drug class includes Ciprofloxacin?,Sulfonylurea,Calcium channel blocker,Glucocorticoid,Fluoroquinolone antibiotic,D,Pharmacology – drug classes
+11,Which drug class includes Ibuprofen?,5-HT3 antagonist,NSAID,Biguanide,Macrolide antibiotic,B,Pharmacology – drug classes
+11,Which vitamin deficiency is associated with beriberi?,Vitamin B12,Vitamin B1,Vitamin K,Vitamin A,B,Biochemistry – vitamins
+11,Oral dose 210 mg yields AUC 42; IV dose 105 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,26.25 %,52.5 %,105 %,62.5 %,B,Pharmaceutical calculations
+11,Which drug is best matched to this mechanism: stimulates alpha and beta adrenoceptors?,Neostigmine,Dobutamine,Tamsulosin,Adrenaline,D,Pharmacology
+11,Which characteristic constituent is associated with Liquorice?,Glycyrrhizin,Cardiac glycosides,Anethole,Piperine,A,Pharmacognosy – plant constituents
+11,Which compound has formula Mg(OH)2?,Magnesium hydroxide,Potassium permanganate,Silver nitrate,Acetic acid,A,Pharmaceutical chemistry
+11,Which mechanism best explains the pharmacological action of Acarbose?,Inhibits intestinal NPC1L1 transporter,Blocks airway muscarinic receptors,Closes beta-cell ATP-sensitive potassium channels,Delays intestinal carbohydrate digestion,D,Pharmacology
+11,Which drug inhibits bacterial DNA gyrase?,Azithromycin,Amoxicillin,Ciprofloxacin,Doxycycline,C,Pharmacology
+11,Which term or structure matches this description: Classification by movement rate?,ABC analysis,Recall,Batch number,FSN analysis,D,Hospital and community pharmacy
+11,A one-compartment drug has apparent volume 64 L and elimination rate constant 0.2 per hour. Calculate clearance.,320 L/h,32 L/h,12.8 L/h,128 L/h,C,Pharmaceutical calculations
+11,Which mechanism best explains the pharmacological action of Clopidogrel?,Increases nitric oxide signaling,Prolongs cardiac repolarization,Inhibits ADP-mediated platelet activation,Inhibits intestinal NPC1L1 transporter,C,Pharmacology
+11,Which description best matches ABC analysis?,Protecting private patient information,First in first out,Classification by annual consumption value,First expiry first out,C,Hospital and community pharmacy
+11,Which description best matches Glidant?,Greasy semisolid preparation,Solid preparation dissolved slowly in mouth,Promotes cohesion of tablet ingredients,Improves powder flow,D,Pharmaceutics – terminology
+11,Which organism causes giardiasis?,Giardia duodenalis,Clostridium tetani,Neisseria gonorrhoeae,Leishmania,A,Microbiology – organisms
+11,Which mechanism best explains the pharmacological action of Empagliflozin?,Reduces proximal tubular glucose reabsorption,Reduces incretin degradation,Reduces hepatic gluconeogenesis,Closes beta-cell ATP-sensitive potassium channels,A,Pharmacology
+11,How many mL of a 25% w/v stock are needed to prepare 320 mL of a 5% w/v solution by dilution?,64 mL,1600 mL,160 mL,256 mL,A,Pharmaceutical calculations
+11,Which drug is best matched to this mechanism: blocks aminoacyl-tRNA binding to bacterial 30S subunit?,Metronidazole,Trimethoprim,Isoniazid,Doxycycline,D,Pharmacology
+11,A hypothetical prescription specifies 130 mg three times daily for 4 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,160 tablets,52 tablets,156 tablets,312 tablets,C,Pharmaceutical calculations
+11,Which drug class includes Amitriptyline?,Thyroid hormone,Angiotensin receptor blocker,Short acting beta-2 agonist,Tricyclic antidepressant,D,Pharmacology – drug classes
+11,Which drug class includes Glibenclamide?,Thyroid hormone,ACE inhibitor,Tricyclic antidepressant,Sulfonylurea,D,Pharmacology – drug classes
+11,Which drug is best matched to this mechanism: causes misreading of bacterial mRNA?,Azithromycin,Trimethoprim,Lactulose,Gentamicin,D,Pharmacology
+11,A pharmacy uses 63 units per day. Supplier lead time is 8 days and safety stock is 126 units. What reorder point should be used?,630 units,126 units,693 units,504 units,A,Pharmaceutical calculations
+11,Which description best matches VED analysis?,Temperature controlled storage and transport,Approved list of medicines,Classification by criticality,Comparison of medication lists across transitions,C,Hospital and community pharmacy
+11,Which drug is best matched to this mechanism: limits repetitive neuronal sodium channel firing?,Phenobarbital,Diazepam,Acyclovir,Carbamazepine,D,Pharmacology
+11,Which drug is best matched to this mechanism: inhibits gastric proton pump?,Empagliflozin,Salbutamol,Montelukast,Omeprazole,D,Pharmacology
+11,Which extraction method is appropriate for many volatile oils from plant material?,Steam distillation,Tablet compression,Dry ashing,Ignition,A,Pharmacognosy
+11,Which of the following is a characteristic adverse effect or safety concern associated with Salbutamol?,Oral candidiasis,Flatulence,Tremor,Hypoglycemia,C,Pharmacology
+11,A 210 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,10500 g,8190 g,8400 g,4200 g,C,Pharmaceutical calculations
+11,Which description best matches Bone marrow?,Site of pulmonary gas exchange,Principal functional cell of liver,Major site of adult blood cell formation,Central regulation of body temperature,C,Anatomy and physiology
+11,Which drug is best matched to this mechanism: blocks cysteinyl leukotriene type 1 receptor?,Ipratropium,Loperamide,Montelukast,Famotidine,C,Pharmacology
+11,Which description best matches Suppository?,Settling of dispersed particles,Freeze drying,Liquid or semiliquid applied with rubbing,Solid dosage form for rectal insertion,D,Pharmaceutics – terminology
+11,Which of the following is a characteristic adverse effect or safety concern associated with Phenobarbital?,Crystal nephropathy,Sedation,Severe neutropenia,Respiratory depression,D,Pharmacology
+11,Which drug is best matched to this mechanism: blocks Na-K-2Cl cotransporter?,Furosemide,Prazosin,Amlodipine,Amiodarone,A,Pharmacology
+11,Which antibiotic inhibits bacterial cell wall cross-linking?,Ciprofloxacin,Amoxicillin,Gentamicin,Chloramphenicol,B,Pharmacology
+11,"Using alligation, how much of a 16% preparation is required to make 630 g of 8% by mixing with a 4% preparation?",315 g,420 g,157.5 g,210 g,D,Pharmaceutical calculations
+11,Which gas is essential for aerobic respiration?,Argon,Nitrogen,Helium,Oxygen,D,General pharmacy
+11,An IV infusion of 420 mL is to run over 5 hours with a 15 drops/mL set. What is the calculated rate?,84 drops/min,42 drops/min,21 drops/min,10.5 drops/min,C,Pharmaceutical calculations
+11,Which organism causes amoebiasis?,Bordetella pertussis,Corynebacterium diphtheriae,Giardia duodenalis,Entamoeba histolytica,D,Microbiology – organisms
+11,Which description best matches Sedimentation?,Settling of dispersed particles,Liquid or semiliquid applied with rubbing,Fraction reaching systemic circulation unchanged,Greasy semisolid preparation,A,Pharmaceutics – terminology
+11,A hypothetical IV bolus of 320 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,32 L,64 L,128 L,1600 L,B,Pharmaceutical calculations
+11,Which mechanism best explains the pharmacological action of Phenobarbital?,Prolongs GABA-A chloride channel opening duration,Binds synaptic vesicle protein 2A,Limits repetitive neuronal sodium channel firing,Binds ergosterol and forms membrane pores,A,Pharmacology
+11,Which mechanism best explains the pharmacological action of Ibuprofen?,Inhibits norepinephrine and serotonin reuptake,Reduces peripheral levodopa conversion,Reversibly inhibits cyclooxygenase,Blocks voltage-gated sodium channels,C,Pharmacology
+12,Which description best matches Homogenization?,Liquid or semiliquid applied with rubbing,Reduction of dispersed phase droplet size,Separation by particle size,Solid particles dispersed in liquid,B,Pharmaceutics – terminology
+12,Which mechanism best explains the pharmacological action of Metoclopramide?,Blocks cysteinyl leukotriene type 1 receptor,Inhibits gastric proton pump,Blocks dopamine D2 receptors,Blocks aminoacyl-tRNA binding to bacterial 30S subunit,C,Pharmacology
+12,Which medicine belongs to the Angiotensin receptor blocker class?,Losartan,Amlodipine,Amitriptyline,Ceftriaxone,A,Pharmacology – drug classes
+12,Which term or structure matches this description: Comparison of medication lists across transitions?,ABC analysis,Medication reconciliation,FIFO,FSN analysis,B,Hospital and community pharmacy
+12,Which mechanism best explains the pharmacological action of Metformin?,Inhibits ADP-mediated platelet activation,Reduces incretin degradation,Potentiates antithrombin activity,Reduces hepatic gluconeogenesis,D,Pharmacology
+12,Which listed natural source is associated with Morphine?,Nux vomica,Ginger,Ephedra,Opium poppy,D,Pharmacognosy – plant constituents
+12,A one-compartment drug has apparent volume 68 L and elimination rate constant 0.2 per hour. Calculate clearance.,34 L/h,13.6 L/h,340 L/h,136 L/h,B,Pharmaceutical calculations
+12,Which drug–class pairing is correct for Ibuprofen?,Selective COX-2 inhibitor,NSAID,Peripheral decarboxylase inhibitor,Tricyclic antidepressant,B,Pharmacology
+12,Which term or structure matches this description: Major site of adult blood cell formation?,Bone marrow,Nephron,Tricuspid valve,Cerebellum,A,Anatomy and physiology
+12,Which term or structure matches this description: Reduction of pathogenic microorganisms on objects?,Disinfection,Unit dose distribution,Medication reconciliation,Pharmacovigilance,A,Hospital and community pharmacy
+12,Which drug–class pairing is correct for Tamsulosin?,PDE5 inhibitor,Antimuscarinic,Uterotonic,Alpha-1A antagonist,D,Pharmacology
+12,Which ointment base type is generally most occlusive?,Aqueous gel,Oleaginous hydrocarbon base,Water-soluble PEG base,Oil-in-water cream,B,Pharmaceutics
+12,Which term or structure matches this description: Time for concentration to fall by half?,Elixir,Homogenization,Half-life,Binder,C,Pharmaceutics – terminology
+12,Which mechanism best explains the pharmacological action of Acetazolamide?,Inhibits osteoclast-mediated bone resorption,Stimulates muscarinic receptors,Reduces proximal tubular bicarbonate reabsorption,Relaxes smooth muscle in prostate and bladder neck,C,Pharmacology
+12,Which medicine belongs to the Opioid analgesic class?,Albendazole,Spironolactone,Furosemide,Morphine,D,Pharmacology – drug classes
+12,A 220 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,8800 g,11000 g,4400 g,8580 g,A,Pharmaceutical calculations
+12,Which drug–class pairing is correct for Misoprostol?,Adrenergic agonist,Prostaglandin E1 analogue,5-alpha reductase inhibitor,Second-generation H1 antagonist,B,Pharmacology
+12,A pharmacy uses 66 units per day. Supplier lead time is 5 days and safety stock is 132 units. What reorder point should be used?,462 units,330 units,528 units,132 units,A,Pharmaceutical calculations
+12,Which drug is best matched to this mechanism: increases nitric oxide signaling?,Atorvastatin,Nitroglycerin,Mannitol,Propranolol,B,Pharmacology
+12,Which of the following is a characteristic adverse effect or safety concern associated with Levothyroxine?,Tachycardia in excess,Somnolence,Dilutional hyponatremia,Esophageal irritation,A,Pharmacology
+12,Which drug is best matched to this mechanism: blocks vascular alpha-1 receptors?,Clonidine,Prazosin,Verapamil,Amlodipine,B,Pharmacology
+12,Which listed natural source is associated with Menthol?,Peppermint,Coffee,Black pepper,Nux vomica,A,Pharmacognosy – plant constituents
+12,Which drug is best matched to this mechanism: reduces cGMP breakdown?,Cetirizine,Adrenaline,Oxytocin,Sildenafil,D,Pharmacology
+12,Which drug–class pairing is correct for Doxycycline?,Rifamycin,Antimycobacterial agent,Tetracycline,Antifolate antibacterial,C,Pharmacology
+12,Which description best matches Tricuspid valve?,Valve between right atrium and ventricle,Principal functional cell of liver,Catecholamine secretion,Major site of adult blood cell formation,A,Anatomy and physiology
+12,Which mechanism best explains the pharmacological action of Alendronate?,Inhibits osteoclast-mediated bone resorption,Blocks peripheral histamine H1 receptors,Reduces acetylcholine breakdown,Stimulates muscarinic receptors,A,Pharmacology
+12,A hypothetical prescription specifies 140 mg three times daily for 5 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,70 tablets,420 tablets,210 tablets,215 tablets,C,Pharmaceutical calculations
+12,Which drug is best matched to this mechanism: blocks voltage-gated sodium channels?,Methotrexate,Lidocaine,Ibuprofen,Morphine,B,Pharmacology
+12,Which process separates liquids based on boiling point?,Sieving,Sedimentation,Distillation,Compression,C,General pharmacy
+12,"Using alligation, how much of a 14% preparation is required to make 660 g of 6% by mixing with a 2% preparation?",165 g,440 g,220 g,330 g,C,Pharmaceutical calculations
+12,Which of the following is a characteristic adverse effect or safety concern associated with Amoxicillin?,QT interval prolongation,Headache,Hypersensitivity reactions,Tendinopathy,C,Pharmacology
+12,Which reagent precipitates sulfate as a white insoluble salt?,Silver nitrate,Barium chloride,Sodium chloride,Potassium iodide,B,Pharmaceutical chemistry
+12,Which description best matches Lyophilization?,Drug enclosed in a shell,Separation through vaporization and condensation,Freeze drying,Settling of dispersed particles,C,Pharmaceutics – terminology
+12,Which drug is best matched to this mechanism: inhibits fungal 14-alpha-demethylase?,Rifampicin,Metronidazole,Diazepam,Fluconazole,D,Pharmacology
+12,An IV infusion of 176 mL is to run over 2 hours with a 15 drops/mL set. What is the calculated rate?,88 drops/min,22 drops/min,11 drops/min,44 drops/min,B,Pharmaceutical calculations
+12,Which drug is best matched to this mechanism: increases colonic osmotic water retention?,Budesonide,Azithromycin,Lactulose,Loperamide,C,Pharmacology
+12,Which deficiency manifestation is associated with Vitamin D?,Rickets in children,Scurvy,Impaired clotting factor activation,Beriberi,A,Biochemistry – vitamins
+12,Which disease is associated with Leishmania?,Leishmaniasis,Typhoid fever,Gonorrhea,Cholera,A,Microbiology – organisms
+12,An ideal first-order drug sample contains 176 mg. Its half-life is 4 hours. How much remains after 12 hours?,22 mg,44 mg,88 mg,11 mg,A,Pharmaceutical calculations
+12,Which drug–class pairing is correct for Clopidogrel?,P2Y12 inhibitor,Cholesterol absorption inhibitor,Central alpha-2 agonist,Organic nitrate,A,Pharmacology
+12,Which mechanism best explains the pharmacological action of Carbimazole?,Inhibits osteoclast-mediated bone resorption,Reduces uric acid synthesis,Inhibits dihydrofolate reductase,Inhibits thyroid hormone synthesis through thyroid peroxidase,D,Pharmacology
+12,How many mL of a 10% w/v stock are needed to prepare 340 mL of a 2% w/v solution by dilution?,170 mL,272 mL,1700 mL,68 mL,D,Pharmaceutical calculations
+12,Which organism causes diphtheria?,Giardia duodenalis,Corynebacterium diphtheriae,Entamoeba histolytica,Candida albicans,B,Microbiology – organisms
+12,A hypothetical IV bolus of 340 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,136 L,68 L,34 L,1700 L,B,Pharmaceutical calculations
+12,Oral dose 220 mg yields AUC 44; IV dose 110 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,27.5 %,65 %,55 %,110 %,C,Pharmaceutical calculations
+12,Which drug is best matched to this mechanism: inhibits ADP-mediated platelet activation?,Clopidogrel,Atorvastatin,Propranolol,Heparin,A,Pharmacology
+12,A prescription is ambiguous about strength. What is the safest dispensing action?,Dispense both strengths,Choose the cheapest strength,Clarify with prescriber before dispensing,Guess based on age alone,C,Hospital and community pharmacy
+12,Which drug is best matched to this mechanism: interferes with arabinogalactan synthesis?,Ethambutol,Isoniazid,Amphotericin B,Albendazole,A,Pharmacology
+12,What is the chemical formula of Sodium hydroxide?,ZnSO4,AgNO3,NaOH,NaCl,C,Pharmaceutical chemistry
+12,Reserpine is obtained from which plant?,Rauwolfia,Ginger,Clove,Digitalis,A,General pharmacy
+13,Which drug is best matched to this mechanism: modulates dopamine and serotonin receptors?,Phenytoin,Haloperidol,Diazepam,Clozapine,D,Pharmacology
+13,A 230 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,11500 g,4600 g,8970 g,9200 g,D,Pharmaceutical calculations
+13,Which drug is best matched to this mechanism: blocks dopamine D2 receptors?,Azithromycin,Metoclopramide,Ipratropium,Doxycycline,B,Pharmacology
+13,Which nephron process moves substances from tubular fluid back to blood?,Secretion,Micturition,Filtration,Reabsorption,D,Anatomy and physiology
+13,Which term or structure matches this description: Central regulation of body temperature?,Parathyroid gland,Erythrocyte,Hypothalamus,Hepatocyte,C,Anatomy and physiology
+13,"Using alligation, how much of a 15% preparation is required to make 690 g of 7% by mixing with a 3% preparation?",345 g,230 g,460 g,172.5 g,B,Pharmaceutical calculations
+13,Which medicine belongs to the Glucocorticoid class?,Amlodipine,Simvastatin,Clopidogrel,Prednisolone,D,Pharmacology – drug classes
+13,Which description best matches Distillation?,Settling of dispersed particles,Promotes tablet breakup,Improves powder flow,Separation through vaporization and condensation,D,Pharmaceutics – terminology
+13,A hypothetical prescription specifies 150 mg three times daily for 6 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,540 tablets,270 tablets,90 tablets,276 tablets,B,Pharmaceutical calculations
+13,Which drug is best matched to this mechanism: inhibits thyroid hormone synthesis through thyroid peroxidase?,Colchicine,Carbimazole,Desmopressin,Pilocarpine,B,Pharmacology
+13,An ideal first-order drug sample contains 184 mg. Its half-life is 5 hours. How much remains after 15 hours?,23 mg,92 mg,11.5 mg,46 mg,A,Pharmaceutical calculations
+13,Which drug is best matched to this mechanism: activates PPAR-alpha?,Fenofibrate,Warfarin,Metformin,Amiodarone,A,Pharmacology
+13,Which deficiency manifestation is associated with Vitamin B1?,Scurvy,Beriberi,Night blindness,Rickets in children,B,Biochemistry – vitamins
+13,How many mL of a 15% w/v stock are needed to prepare 360 mL of a 3% w/v solution by dilution?,180 mL,1800 mL,72 mL,288 mL,C,Pharmaceutical calculations
+13,Which medicine belongs to the Benzimidazole anthelmintic class?,Albendazole,Metronidazole,Diazepam,Warfarin,A,Pharmacology – drug classes
+13,Which compound has formula KCl?,Potassium chloride,Magnesium hydroxide,Aluminium hydroxide,Hydrochloric acid,A,Pharmaceutical chemistry
+13,Which drug–class pairing is correct for Ciprofloxacin?,Nitroimidazole,Rifamycin,Macrolide,Fluoroquinolone,D,Pharmacology
+13,Which drug–class pairing is correct for Levothyroxine?,Selective COX-2 inhibitor,Microtubule inhibitor,Thyroid hormone replacement,Antimetabolite,C,Pharmacology
+13,What is the chemical formula of Calcium carbonate?,BaSO4,NaHCO3,CaCO3,C6H12O6,C,Pharmaceutical chemistry
+13,Which drug–class pairing is correct for Allopurinol?,Xanthine oxidase inhibitor,Microtubule inhibitor,Antimetabolite,Selective COX-2 inhibitor,A,Pharmacology
+13,Which drug class includes Omeprazole?,Proton pump inhibitor,Antiviral,Calcium channel blocker,Statin,A,Pharmacology – drug classes
+13,Which of the following is a characteristic adverse effect or safety concern associated with Carbamazepine?,Acute dystonia,Sexual dysfunction,Hepatic enzyme elevation,Hyponatremia,D,Pharmacology
+13,Which microorganism group has ergosterol as a major membrane component?,Viruses,Bacteria,Prions,Fungi,D,Microbiology
+13,Which drug–class pairing is correct for Ethambutol?,Rifamycin,Antimycobacterial arabinosyl transferase inhibitor,Nitroimidazole,Polyene antifungal,B,Pharmacology
+13,Which mechanism best explains the pharmacological action of Hydroxychloroquine?,Blocks voltage-gated sodium channels,Provides synthetic T4,Blocks peripheral histamine H1 receptors,Alters lysosomal function,D,Pharmacology
+13,Which hormone regulates blood glucose by lowering it?,Insulin,Cortisol,Glucagon,Adrenaline,A,General pharmacy
+13,Which term or structure matches this description: First expiry first out?,FEFO,Autoclave,VED analysis,Expiry date,A,Hospital and community pharmacy
+13,Which organism causes botulism?,Treponema pallidum,Vibrio cholerae,Neisseria gonorrhoeae,Clostridium botulinum,D,Microbiology – organisms
+13,Which drug is best matched to this mechanism: inhibits bacterial DNA-dependent RNA polymerase?,Isoniazid,Rifampicin,Doxycycline,Fluconazole,B,Pharmacology
+13,Which of the following is a characteristic adverse effect or safety concern associated with Empagliflozin?,Hypoglycemia,Headache,Genital mycotic infection,Neuropsychiatric reactions,C,Pharmacology
+13,Which term or structure matches this description: Solid particles dispersed in liquid?,Suspension,Suppository,Tablet,Lyophilization,A,Pharmaceutics – terminology
+13,Which instrument measures mass?,Balance,Burette,Thermometer,Pipette,A,General pharmacy
+13,Which description best matches Half-life?,Retards oxidation,Time for concentration to fall by half,Dispersion of two immiscible liquids,Solid dosage form for rectal insertion,B,Pharmaceutics – terminology
+13,A hypothetical IV bolus of 360 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,144 L,36 L,1800 L,72 L,D,Pharmaceutical calculations
+13,Which medicine belongs to the Macrolide antibiotic class?,Azithromycin,Salbutamol,Warfarin,Furosemide,A,Pharmacology – drug classes
+13,Which characteristic constituent is associated with Coffee?,Emetine,Caffeine,Strychnine,Glycyrrhizin,B,Pharmacognosy – plant constituents
+13,Which drug class includes Fluconazole?,H2 receptor blocker,Biguanide,Penicillin antibiotic,Azole antifungal,D,Pharmacology – drug classes
+13,An IV infusion of 276 mL is to run over 3 hours with a 15 drops/mL set. What is the calculated rate?,23 drops/min,46 drops/min,92 drops/min,11.5 drops/min,A,Pharmaceutical calculations
+13,Which medicine belongs to the Fluoroquinolone antibiotic class?,Ibuprofen,Lidocaine,Diazepam,Ciprofloxacin,D,Pharmacology – drug classes
+13,Which drug–class pairing is correct for Acetazolamide?,Adrenergic agonist,Alpha-1A antagonist,5-alpha reductase inhibitor,Carbonic anhydrase inhibitor,D,Pharmacology
+13,Which term or structure matches this description: Sweetened hydroalcoholic oral liquid?,Implant,Comminution,Homogenization,Elixir,D,Pharmaceutics – terminology
+13,A pharmacy uses 69 units per day. Supplier lead time is 6 days and safety stock is 138 units. What reorder point should be used?,414 units,621 units,552 units,138 units,C,Pharmaceutical calculations
+13,Which listed natural source is associated with Curcumin?,Black pepper,Belladonna,Turmeric,Peppermint,C,Pharmacognosy – plant constituents
+13,Which description best matches Cold chain?,Explaining safe and appropriate medicine use,Classification by criticality,Identifier for a production lot,Temperature controlled storage and transport,D,Hospital and community pharmacy
+13,Which mechanism best explains the pharmacological action of Amitriptyline?,Inhibits norepinephrine and serotonin reuptake,Activates mu opioid receptors,Converted to dopamine in the CNS,Binds synaptic vesicle protein 2A,A,Pharmacology
+13,Which term or structure matches this description: Identifier for a production lot?,Formulary,Batch number,Autoclave,Medication reconciliation,B,Hospital and community pharmacy
+13,A one-compartment drug has apparent volume 72 L and elimination rate constant 0.2 per hour. Calculate clearance.,14.4 L/h,36 L/h,360 L/h,144 L/h,A,Pharmaceutical calculations
+13,Which drug is best matched to this mechanism: reduces conversion of testosterone to DHT?,Finasteride,Dobutamine,Misoprostol,Cetirizine,A,Pharmacology
+13,Oral dose 230 mg yields AUC 46; IV dose 115 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,67.5 %,57.5 %,115 %,28.75 %,B,Pharmaceutical calculations
+13,Which mechanism best explains the pharmacological action of Diazepam?,Enhances GABA-A chloride channel opening frequency,Inhibits parasite microtubule formation,Inhibits fungal 14-alpha-demethylase,Inhibits viral DNA polymerase after activation,A,Pharmacology
+14,Which of the following is a characteristic adverse effect or safety concern associated with Nitroglycerin?,Headache,Thyroid dysfunction,First-dose orthostatic hypotension,Bleeding,A,Pharmacology
+14,Which drug is best matched to this mechanism: inhibits fungal squalene epoxidase?,Terbinafine,Fluconazole,Phenytoin,Isoniazid,A,Pharmacology
+14,Which term or structure matches this description: Separation using porous medium?,Ointment,Suspension,Filtration,Syrup,C,Pharmaceutics – terminology
+14,Which term or structure matches this description: Reduces friction during tablet ejection?,Disintegrant,Elixir,Lubricant,Lyophilization,C,Pharmaceutics – terminology
+14,A hypothetical prescription specifies 160 mg three times daily for 7 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,112 tablets,336 tablets,672 tablets,343 tablets,B,Pharmaceutical calculations
+14,Which abbreviation means by mouth?,IV,PO,SC,IM,B,General pharmacy
+14,How many mL of a 20% w/v stock are needed to prepare 380 mL of a 4% w/v solution by dilution?,304 mL,190 mL,1900 mL,76 mL,D,Pharmaceutical calculations
+14,Which adverse effect is particularly associated with ACE inhibitors?,Hypercalcemia,Hyperkalemia,Ototoxicity,Hypokalemia,B,Pharmacology
+14,Which compound is the characteristic pungent alkaloid of black pepper?,Piperine,Quinine,Atropine,Reserpine,A,Pharmacognosy
+14,What is the chemical formula of Potassium permanganate?,NaHCO3,NaCl,KMnO4,AgNO3,C,Pharmaceutical chemistry
+14,Which adverse effect is particularly associated with aminoglycoside antibiotics?,Gingival hyperplasia,Dry cough,Ototoxicity,Hypoglycemia,C,Pharmacology
+14,Which drug class includes Albendazole?,Angiotensin receptor blocker,Opioid analgesic,Benzimidazole anthelmintic,NSAID,C,Pharmacology – drug classes
+14,What is the chemical formula of Silver nitrate?,AgNO3,ZnSO4,NaCl,BaSO4,A,Pharmaceutical chemistry
+14,A pharmacy uses 72 units per day. Supplier lead time is 7 days and safety stock is 144 units. What reorder point should be used?,720 units,144 units,504 units,648 units,D,Pharmaceutical calculations
+14,Which mechanism best explains the pharmacological action of Gentamicin?,Inhibits bacterial DNA-dependent RNA polymerase,Inhibits bacterial dihydrofolate reductase,Causes misreading of bacterial mRNA,Blocks aminoacyl-tRNA binding to bacterial 30S subunit,C,Pharmacology
+14,Which drug is best matched to this mechanism: alters lysosomal function?,Hydroxychloroquine,Desmopressin,Methotrexate,Celecoxib,A,Pharmacology
+14,Which agent competitively antagonizes opioid receptors in overdose?,Atropine,Naloxone,Flumazenil,Protamine,B,Pharmacology
+14,Which drug class includes Famotidine?,H2 receptor blocker,H1 antihistamine,ACE inhibitor,Aldosterone antagonist,A,Pharmacology – drug classes
+14,Which disease is associated with Plasmodium?,Syphilis,Gonorrhea,Malaria,Tuberculosis,C,Microbiology – organisms
+14,Which mechanism best explains the pharmacological action of Amoxicillin?,Reduces intestinal motility via mu receptors,Inhibits bacterial transpeptidases,Inhibits gastric proton pump,Inhibits bacterial dihydrofolate reductase,B,Pharmacology
+14,An ideal first-order drug sample contains 192 mg. Its half-life is 6 hours. How much remains after 18 hours?,96 mg,24 mg,48 mg,12 mg,B,Pharmaceutical calculations
+14,Which term or structure matches this description: Classification by criticality?,Expiry date,FIFO,VED analysis,Quarantine stock,C,Hospital and community pharmacy
+14,Which drug–class pairing is correct for Atorvastatin?,Fibrate,Statin,Cholesterol absorption inhibitor,Alpha-glucosidase inhibitor,B,Pharmacology
+14,A hypothetical IV bolus of 380 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,1900 L,76 L,152 L,38 L,B,Pharmaceutical calculations
+14,Which mechanism best explains the pharmacological action of Methotrexate?,Inhibits dihydrofolate reductase,Reduces uric acid synthesis,Stimulates renal V2 receptors,Inhibits osteoclast-mediated bone resorption,A,Pharmacology
+14,Oral dose 240 mg yields AUC 48; IV dose 120 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,70 %,30 %,120 %,60 %,D,Pharmaceutical calculations
+14,Which medicine belongs to the Antiviral class?,Lidocaine,Salbutamol,Metformin,Acyclovir,D,Pharmacology – drug classes
+14,"Using alligation, how much of a 16% preparation is required to make 720 g of 8% by mixing with a 4% preparation?",180 g,360 g,480 g,240 g,D,Pharmaceutical calculations
+14,Which term or structure matches this description: Individual ready to administer doses?,Formulary,Cold chain,Unit dose distribution,Confidentiality,C,Hospital and community pharmacy
+14,Which of the following is a characteristic adverse effect or safety concern associated with Clozapine?,Severe neutropenia,Respiratory depression,Sexual dysfunction,Gastrointestinal bleeding,A,Pharmacology
+14,Which mechanism best explains the pharmacological action of Ondansetron?,Blocks histamine H2 receptors on parietal cells,Blocks airway muscarinic receptors,Blocks serotonin 5-HT3 receptors,Inhibits bacterial transpeptidases,C,Pharmacology
+14,Which term or structure matches this description: Solid dosage form for rectal insertion?,Suspension,Capsule,Homogenization,Suppository,D,Pharmaceutics – terminology
+14,Which drug class includes Ipratropium?,Calcium channel blocker,Antimuscarinic bronchodilator,Fluoroquinolone antibiotic,Nitroimidazole,B,Pharmacology – drug classes
+14,Which description best matches Disintegrant?,Promotes tablet breakup,Fraction reaching systemic circulation unchanged,Separation through vaporization and condensation,Settling of dispersed particles,A,Pharmaceutics – terminology
+14,An IV infusion of 384 mL is to run over 4 hours with a 15 drops/mL set. What is the calculated rate?,12 drops/min,24 drops/min,48 drops/min,96 drops/min,B,Pharmaceutical calculations
+14,Which mechanism best explains the pharmacological action of Sitagliptin?,Delays intestinal carbohydrate digestion,Activates PPAR-gamma,Reduces proximal tubular glucose reabsorption,Reduces incretin degradation,D,Pharmacology
+14,A one-compartment drug has apparent volume 76 L and elimination rate constant 0.2 per hour. Calculate clearance.,15.2 L/h,38 L/h,380 L/h,152 L/h,A,Pharmaceutical calculations
+14,Which process removes microorganisms including spores?,Sedimentation,Sterilization,Dilution,Filtration alone,B,General pharmacy
+14,Which action most directly reduces selection errors involving look-alike packaging?,Store all similar packs together,Use only alphabetical order,Separate storage and clear labeling,Remove strength labels,C,Hospital and community pharmacy
+14,Which of the following is a characteristic adverse effect or safety concern associated with Isoniazid?,Hyperkalemia,Optic neuritis,Orange discoloration of body fluids,Peripheral neuropathy,D,Pharmacology
+14,Which deficiency manifestation is associated with Vitamin B12?,Scurvy,Night blindness,Megaloblastic anemia with neurological signs,Pellagra,C,Biochemistry – vitamins
+14,Which listed natural source is associated with Aloin?,Peppermint,Aloe latex,Colchicum,Digitalis,B,Pharmacognosy – plant constituents
+14,Which compound has formula CH3COOH?,Water,Potassium permanganate,Acetic acid,Sodium chloride,C,Pharmaceutical chemistry
+14,Which mechanism best explains the pharmacological action of Clozapine?,Modulates dopamine and serotonin receptors,Reduces peripheral levodopa conversion,Stabilizes inactivated voltage-gated sodium channels,Enhances GABA-A chloride channel opening frequency,A,Pharmacology
+14,Which term or structure matches this description: Pumps blood into pulmonary artery?,Right ventricle,Cerebellum,Small intestine,Parathyroid gland,A,Anatomy and physiology
+14,Which medicine belongs to the Aminoglycoside antibiotic class?,Amitriptyline,Heparin,Prednisolone,Gentamicin,D,Pharmacology – drug classes
+14,Which description best matches Right ventricle?,Thyroid hormone production,Coordinates movement and balance,Valve between right atrium and ventricle,Pumps blood into pulmonary artery,D,Anatomy and physiology
+14,Which of the following is a characteristic adverse effect or safety concern associated with Hydroxychloroquine?,Diarrhea,Myelosuppression,Agranulocytosis,Retinal toxicity,D,Pharmacology
+14,Which mechanism best explains the pharmacological action of Verapamil?,Blocks Na-Cl cotransporter,Slows AV nodal conduction,Increases nitric oxide signaling,Blocks Na-K-2Cl cotransporter,B,Pharmacology
+14,A 240 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,9360 g,9600 g,12000 g,4800 g,B,Pharmaceutical calculations
+15,Which mechanism best explains the pharmacological action of Allopurinol?,Activates mu opioid receptors,Stimulates renal V2 receptors,Reduces peripheral levodopa conversion,Reduces uric acid synthesis,D,Pharmacology
+15,Which drug class includes Levothyroxine?,Glucocorticoid,Thyroid hormone,Tetracycline antibiotic,Typical antipsychotic,B,Pharmacology – drug classes
+15,Which organism causes tetanus?,Neisseria gonorrhoeae,Bordetella pertussis,Rabies virus,Clostridium tetani,D,Microbiology – organisms
+15,A hypothetical prescription specifies 170 mg three times daily for 3 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,153 tablets,306 tablets,51 tablets,156 tablets,A,Pharmaceutical calculations
+15,A 250 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,12500 g,10000 g,9750 g,5000 g,B,Pharmaceutical calculations
+15,Which of the following is a characteristic adverse effect or safety concern associated with Cetirizine?,Tachycardia in excess,Agranulocytosis,Urinary retention,Somnolence,D,Pharmacology
+15,Which drug inhibits hepatic HMG-CoA reductase?,Cholestyramine,Atorvastatin,Fenofibrate,Ezetimibe,B,Pharmacology
+15,An IV infusion of 500 mL is to run over 5 hours with a 15 drops/mL set. What is the calculated rate?,50 drops/min,100 drops/min,25 drops/min,12.5 drops/min,C,Pharmaceutical calculations
+15,Which term or structure matches this description: Functional cell of nervous system?,Adrenal medulla,Gallbladder,Alveolus,Neuron,D,Anatomy and physiology
+15,Which drug is best matched to this mechanism: blocks serotonin 5-HT3 receptors?,Famotidine,Montelukast,Ondansetron,Doxycycline,C,Pharmacology
+15,Which term means an unwanted harmful response to a medicine?,Formulation,Prescription,Indication,Adverse drug reaction,D,General pharmacy
+15,Which drug class includes Morphine?,ACE inhibitor,Loop diuretic,Antiviral,Opioid analgesic,D,Pharmacology – drug classes
+15,"Using alligation, how much of a 14% preparation is required to make 750 g of 6% by mixing with a 2% preparation?",375 g,187.5 g,500 g,250 g,D,Pharmaceutical calculations
+15,Which characteristic constituent is associated with Rauwolfia?,Caffeine,Reserpine,Cascarosides,Cardiac glycosides,B,Pharmacognosy – plant constituents
+15,Which drug reduces glucose production in the liver as a principal action?,Glucagon,Acarbose,Insulin glargine,Metformin,D,Pharmacology
+15,A hypothetical IV bolus of 400 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,40 L,2000 L,80 L,160 L,C,Pharmaceutical calculations
+15,Which of the following is a characteristic adverse effect or safety concern associated with Rifampicin?,Photosensitivity,Orange discoloration of body fluids,Metallic taste,Optic neuritis,B,Pharmacology
+15,Which drug is best matched to this mechanism: blocks airway muscarinic receptors?,Montelukast,Ipratropium,Sitagliptin,Salbutamol,B,Pharmacology
+15,An ideal first-order drug sample contains 200 mg. Its half-life is 2 hours. How much remains after 6 hours?,100 mg,12.5 mg,25 mg,50 mg,C,Pharmaceutical calculations
+15,Which carbohydrate is a monosaccharide?,Sucrose,Starch,Glucose,Cellulose,C,General pharmacy
+15,Which of the following is a characteristic adverse effect or safety concern associated with Desmopressin?,Esophageal irritation,Diarrhea,Bradycardia,Dilutional hyponatremia,D,Pharmacology
+15,Which term or structure matches this description: Pumps blood into aorta?,Parathyroid gland,Left ventricle,Tricuspid valve,Adrenal medulla,B,Anatomy and physiology
+15,Which term or structure matches this description: Liquid or semiliquid applied with rubbing?,Sieving,Homogenization,Liniment,Emulsion,C,Pharmaceutics – terminology
+15,Which compound has formula NaOH?,Ammonium chloride,Sodium hydroxide,Barium sulfate,Water,B,Pharmaceutical chemistry
+15,Which mechanism best explains the pharmacological action of Trimethoprim?,Inhibits bacterial transpeptidases,Inhibits fungal 14-alpha-demethylase,Inhibits bacterial DNA gyrase and topoisomerase IV,Inhibits bacterial dihydrofolate reductase,D,Pharmacology
+15,A pharmacy uses 75 units per day. Supplier lead time is 8 days and safety stock is 150 units. What reorder point should be used?,150 units,825 units,600 units,750 units,D,Pharmaceutical calculations
+15,Oral dose 250 mg yields AUC 50; IV dose 125 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,72.5 %,62.5 %,31.25 %,125 %,B,Pharmaceutical calculations
+15,Which drug is best matched to this mechanism: inhibits sodium-potassium ATPase?,Verapamil,Heparin,Digoxin,Ezetimibe,C,Pharmacology
+15,Which description best matches Binder?,Greasy semisolid preparation,Promotes cohesion of tablet ingredients,Promotes tablet breakup,Liquid or semiliquid applied with rubbing,B,Pharmaceutics – terminology
+15,Which drug–class pairing is correct for Amoxicillin?,Antifolate antibacterial,Osmotic laxative,Aminopenicillin,Nitroimidazole,C,Pharmacology
+15,Which vitamin deficiency is associated with rickets in children?,Vitamin D,Vitamin K,Vitamin B12,Vitamin A,A,Biochemistry – vitamins
+15,Which drug class includes Cetirizine?,Calcium channel blocker,H1 antihistamine,H2 receptor blocker,Sulfonylurea,B,Pharmacology – drug classes
+15,Which analytical titration commonly uses EDTA?,Precipitation with silver only,Complexometric,Non-aqueous redox only,Acid-base only,B,Pharmaceutical chemistry
+15,What is the chemical formula of Hydrochloric acid?,HCl,CO2,KMnO4,H2O2,A,Pharmaceutical chemistry
+15,Which listed natural source is associated with Colchicine?,Colchicum,Opium poppy,Digitalis,Senna,A,Pharmacognosy – plant constituents
+15,Which mechanism best explains the pharmacological action of Praziquantel?,Increases parasite membrane calcium permeability,Enhances GABA-A chloride channel opening frequency,Binds ergosterol and forms membrane pores,Inhibits fungal 14-alpha-demethylase,A,Pharmacology
+15,Which description best matches Lubricant?,Reduces friction during tablet ejection,Settling of dispersed particles,Liquid or semiliquid applied with rubbing,Solid particles dispersed in liquid,A,Pharmaceutics – terminology
+15,Which description best matches Ointment?,Inhibits microbial growth,Greasy semisolid preparation,Time for concentration to fall by half,Fraction reaching systemic circulation unchanged,B,Pharmaceutics – terminology
+15,Which medicine belongs to the Cephalosporin antibiotic class?,Hydrochlorothiazide,Heparin,Amlodipine,Ceftriaxone,D,Pharmacology – drug classes
+15,Which drug class includes Spironolactone?,Tetracycline antibiotic,ACE inhibitor,Angiotensin receptor blocker,Aldosterone antagonist,D,Pharmacology – drug classes
+15,Which of the following is a characteristic adverse effect or safety concern associated with Warfarin?,Hypoglycemia,Gastrointestinal intolerance,Bleeding and elevated INR,Gastrointestinal symptoms,C,Pharmacology
+15,Which term or structure matches this description: Temperature controlled storage and transport?,Cold chain,FSN analysis,Patient counseling,Medication reconciliation,A,Hospital and community pharmacy
+15,Which medicine belongs to the Typical antipsychotic class?,Haloperidol,Cetirizine,Ibuprofen,Fluconazole,A,Pharmacology – drug classes
+15,Which drug–class pairing is correct for Cetirizine?,Bisphosphonate,Vasopressin analogue,Second-generation H1 antagonist,Acetylcholinesterase inhibitor,C,Pharmacology
+15,Which of the following is a characteristic adverse effect or safety concern associated with Pilocarpine?,Diarrhea,Urinary retention,Sweating,Tachycardia,C,Pharmacology
+15,Which of the following is a characteristic adverse effect or safety concern associated with Metoclopramide?,Extrapyramidal reactions,Oral candidiasis,Tremor,Hypersensitivity reactions,A,Pharmacology
+15,Which description best matches Formulary?,Individual ready to administer doses,Stock isolated pending quality decision,Classification by annual consumption value,Approved list of medicines,D,Hospital and community pharmacy
+15,Which information is essential to communicate during a medication reconciliation?,Actual medicines used including nonprescription products,Only the patient's address,Only stock availability,Only brand names of new prescriptions,A,Hospital and community pharmacy
+15,How many mL of a 25% w/v stock are needed to prepare 400 mL of a 5% w/v solution by dilution?,320 mL,200 mL,2000 mL,80 mL,D,Pharmaceutical calculations
+15,A one-compartment drug has apparent volume 80 L and elimination rate constant 0.2 per hour. Calculate clearance.,400 L/h,40 L/h,160 L/h,16 L/h,D,Pharmaceutical calculations
+16,What is the chemical formula of Glucose?,BaSO4,C6H12O6,NH4Cl,CaCO3,B,Pharmaceutical chemistry
+16,Which drug–class pairing is correct for Terbinafine?,Allylamine antifungal,Rifamycin,Anthelmintic,Antiviral nucleoside analogue,A,Pharmacology
+16,Which term or structure matches this description: Classification by annual consumption value?,FIFO,FEFO,Cold chain,ABC analysis,D,Hospital and community pharmacy
+16,Which medicine belongs to the Azole antifungal class?,Fluconazole,Warfarin,Diazepam,Simvastatin,A,Pharmacology – drug classes
+16,Which medicine belongs to the Short acting beta-2 agonist class?,Metronidazole,Carbimazole,Salbutamol,Acyclovir,C,Pharmacology – drug classes
+16,"At constant path length, absorbance doubles in the linear Beer-Lambert range. What happens to concentration?",It halves,It quadruples,It stays constant,It doubles,D,Pharmaceutical chemistry
+16,A hypothetical prescription specifies 180 mg three times daily for 4 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,216 tablets,220 tablets,432 tablets,72 tablets,A,Pharmaceutical calculations
+16,Which drug–class pairing is correct for Ipratropium?,Short-acting muscarinic antagonist,H2 receptor antagonist,SGLT2 inhibitor,5-HT3 antagonist,A,Pharmacology
+16,Which term or structure matches this description: Freeze drying?,Suspension,Filtration,Lozenge,Lyophilization,D,Pharmaceutics – terminology
+16,Which vitamin deficiency is associated with impaired clotting factor activation?,Vitamin A,Vitamin K,Vitamin B1,Vitamin C,B,Biochemistry – vitamins
+16,Which hormone directly promotes water reabsorption in collecting ducts?,Calcitonin,Thyroxine,Glucagon,Antidiuretic hormone,D,Anatomy and physiology
+16,Which practice helps prevent dispensing expired stock?,Ignoring expiry dates,Last expiry first out,Random selection,First expiry first out,D,General pharmacy
+16,Which drug–class pairing is correct for Heparin?,Cholesterol absorption inhibitor,Vitamin K antagonist,Indirect anticoagulant,Cardiac glycoside,C,Pharmacology
+16,Which drug is best matched to this mechanism: inhibits bacterial transpeptidases?,Ondansetron,Ciprofloxacin,Amoxicillin,Metronidazole,C,Pharmacology
+16,Which listed natural source is associated with Cardiac glycosides?,Ginger,Black pepper,Coffee,Digitalis,D,Pharmacognosy – plant constituents
+16,Which mechanism best explains the pharmacological action of Ciprofloxacin?,Causes misreading of bacterial mRNA,Inhibits bacterial DNA gyrase and topoisomerase IV,Inhibits bacterial dihydrofolate reductase,Blocks aminoacyl-tRNA binding to bacterial 30S subunit,B,Pharmacology
+16,Which drug is best matched to this mechanism: inhibits intestinal NPC1L1 transporter?,Sitagliptin,Ezetimibe,Glipizide,Warfarin,B,Pharmacology
+16,An ideal first-order drug sample contains 208 mg. Its half-life is 3 hours. How much remains after 9 hours?,52 mg,26 mg,104 mg,13 mg,B,Pharmaceutical calculations
+16,Which of the following is a characteristic adverse effect or safety concern associated with Prazosin?,Constipation,Hyponatremia,First-dose orthostatic hypotension,Hyperkalemia,C,Pharmacology
+16,Which term or structure matches this description: Coordinates movement and balance?,Alveolus,Neuron,Cerebellum,Pancreatic beta cell,C,Anatomy and physiology
+16,Which description best matches Quarantine stock?,Individual ready to administer doses,Stock isolated pending quality decision,Classification by annual consumption value,Detection and prevention of adverse medicine effects,B,Hospital and community pharmacy
+16,Which drug–class pairing is correct for Gentamicin?,Nitroimidazole,Tetracycline,5-HT3 antagonist,Aminoglycoside,D,Pharmacology
+16,What is the chemical formula of Carbon dioxide?,H2O2,CO2,KCl,ZnSO4,B,Pharmaceutical chemistry
+16,How many mL of a 10% w/v stock are needed to prepare 420 mL of a 2% w/v solution by dilution?,210 mL,84 mL,336 mL,2100 mL,B,Pharmaceutical calculations
+16,Which organism causes rabies?,Rabies virus,Candida albicans,Salmonella Typhi,Clostridium botulinum,A,Microbiology – organisms
+16,Which drug–class pairing is correct for Salbutamol?,Short-acting beta-2 agonist,Sulfonylurea,H2 receptor antagonist,Thiazolidinedione,A,Pharmacology
+16,Which term or structure matches this description: First in first out?,Recall,Aseptic technique,FEFO,FIFO,D,Hospital and community pharmacy
+16,Which of the following is a characteristic adverse effect or safety concern associated with Neostigmine?,Esophageal irritation,Dilutional hyponatremia,Bradycardia,Agranulocytosis,C,Pharmacology
+16,Which mechanism best explains the pharmacological action of Misoprostol?,Reduces proximal tubular bicarbonate reabsorption,Increases cardiac contractility via beta-1 signaling,Relaxes smooth muscle in prostate and bladder neck,Reduces gastric acid secretion and promotes mucosal protection,D,Pharmacology
+16,"Using alligation, how much of a 15% preparation is required to make 780 g of 7% by mixing with a 3% preparation?",260 g,520 g,195 g,390 g,A,Pharmaceutical calculations
+16,Which of the following is a characteristic adverse effect or safety concern associated with Famotidine?,Dry mouth,Bloating,Tremor,Headache,D,Pharmacology
+16,Which listed natural source is associated with Reserpine?,Cascara,Black pepper,Rauwolfia,Ephedra,C,Pharmacognosy – plant constituents
+16,Which listed natural source is associated with Piperine?,Belladonna,Liquorice,Black pepper,Nux vomica,C,Pharmacognosy – plant constituents
+16,Which drug is best matched to this mechanism: competitively blocks muscarinic receptors?,Carbimazole,Adrenaline,Atropine,Oxytocin,C,Pharmacology
+16,Which of the following is a characteristic adverse effect or safety concern associated with Levodopa?,Severe cutaneous reactions,Sexual dysfunction,Dyskinesia,CNS toxicity at excessive levels,C,Pharmacology
+16,Oral dose 260 mg yields AUC 52; IV dose 130 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,65 %,130 %,75 %,32.5 %,A,Pharmaceutical calculations
+16,Which description best matches Solution?,Dosage form placed within tissue,Liquid or semiliquid applied with rubbing,Separation through vaporization and condensation,Homogeneous molecular dispersion,D,Pharmaceutics – terminology
+16,Which apparatus commonly measures liquid volume accurately in titration?,Spatula,Mortar,Burette,Watch glass,C,General pharmacy
+16,Which of the following is a characteristic adverse effect or safety concern associated with Methotrexate?,Myelosuppression,Retinal toxicity,Diarrhea,Somnolence,A,Pharmacology
+16,A one-compartment drug has apparent volume 84 L and elimination rate constant 0.2 per hour. Calculate clearance.,42 L/h,168 L/h,420 L/h,16.8 L/h,D,Pharmaceutical calculations
+16,Which drug–class pairing is correct for Lactulose?,Tetracycline,Osmotic laxative,Antifolate antibacterial,Peripheral opioid agonist,B,Pharmacology
+16,A 260 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,10140 g,13000 g,10400 g,5200 g,C,Pharmaceutical calculations
+16,Which of the following is a characteristic adverse effect or safety concern associated with Gentamicin?,QT interval prolongation,Hypersensitivity reactions,Ototoxicity,Peripheral neuropathy,C,Pharmacology
+16,A hypothetical IV bolus of 420 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,2100 L,42 L,168 L,84 L,D,Pharmaceutical calculations
+16,Which of the following is a characteristic adverse effect or safety concern associated with Alendronate?,Dilutional hyponatremia,Agranulocytosis,Esophageal irritation,Tachycardia,C,Pharmacology
+16,Which drug–class pairing is correct for Sitagliptin?,Thiazolidinedione,DPP-4 inhibitor,Leukotriene receptor antagonist,Biguanide,B,Pharmacology
+16,Which medicine belongs to the Penicillin antibiotic class?,Prednisolone,Carbimazole,Amoxicillin,Warfarin,C,Pharmacology – drug classes
+16,An IV infusion of 208 mL is to run over 2 hours with a 15 drops/mL set. What is the calculated rate?,13 drops/min,26 drops/min,52 drops/min,104 drops/min,B,Pharmaceutical calculations
+16,A pharmacy uses 78 units per day. Supplier lead time is 5 days and safety stock is 156 units. What reorder point should be used?,624 units,546 units,390 units,156 units,B,Pharmaceutical calculations
+16,Which description best matches Pessary?,Dosage form for vaginal insertion,Reduction of dispersed phase droplet size,Dispersion of two immiscible liquids,Dosage form placed within tissue,A,Pharmaceutics – terminology
+17,"Using alligation, how much of a 16% preparation is required to make 810 g of 8% by mixing with a 4% preparation?",405 g,540 g,202.5 g,270 g,D,Pharmaceutical calculations
+17,What is the chemical formula of Ethanol?,NH4Cl,KMnO4,C2H5OH,CaCl2,C,Pharmaceutical chemistry
+17,Which medicine belongs to the Nitroimidazole class?,Clopidogrel,Metronidazole,Carbimazole,Heparin,B,Pharmacology – drug classes
+17,Which drug–class pairing is correct for Azithromycin?,Antifolate antibacterial,Aminoglycoside,Macrolide,Dopamine antagonist prokinetic,C,Pharmacology
+17,A hypothetical prescription specifies 190 mg three times daily for 5 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,95 tablets,290 tablets,570 tablets,285 tablets,D,Pharmaceutical calculations
+17,Which mechanism best explains the pharmacological action of Morphine?,Blocks voltage-gated sodium channels,Activates mu opioid receptors,Inhibits serotonin reuptake transporter,Inhibits dihydrofolate reductase,B,Pharmacology
+17,Which evaluation detects foreign matter such as soil contamination through inorganic residue?,Ash value determination,Disintegration time,Acid value of fixed oil only,Tablet hardness,A,Pharmacognosy
+17,Which drug is best matched to this mechanism: increases cardiac contractility via beta-1 signaling?,Dobutamine,Atropine,Adrenaline,Pilocarpine,A,Pharmacology
+17,A one-compartment drug has apparent volume 88 L and elimination rate constant 0.2 per hour. Calculate clearance.,440 L/h,176 L/h,44 L/h,17.6 L/h,D,Pharmaceutical calculations
+17,Which measure best protects confidential patient records?,Use a common public password,Print records for every visitor,Restrict access to authorized personnel,Share records in public groups,C,Hospital and community pharmacy
+17,An ideal first-order drug sample contains 216 mg. Its half-life is 4 hours. How much remains after 12 hours?,27 mg,108 mg,13.5 mg,54 mg,A,Pharmaceutical calculations
+17,Which drug–class pairing is correct for Prazosin?,Thiazide diuretic,Vitamin K antagonist,Alpha-1 blocker,Dihydropyridine calcium channel blocker,C,Pharmacology
+17,Which mechanism best explains the pharmacological action of Azithromycin?,Inhibits bacterial 50S ribosomal translocation,Blocks dopamine D2 receptors,Causes misreading of bacterial mRNA,Inhibits bacterial dihydrofolate reductase,A,Pharmacology
+17,Which characteristic constituent is associated with Ephedra?,Emetine,Strychnine,Quinine,Ephedrine,D,Pharmacognosy – plant constituents
+17,Which compound has formula AgNO3?,Ethanol,Zinc sulfate,Silver nitrate,Sodium chloride,C,Pharmaceutical chemistry
+17,A pharmacy uses 81 units per day. Supplier lead time is 6 days and safety stock is 162 units. What reorder point should be used?,162 units,486 units,648 units,729 units,C,Pharmaceutical calculations
+17,Which medicine belongs to the Vitamin K antagonist class?,Warfarin,Cetirizine,Ipratropium,Morphine,A,Pharmacology – drug classes
+17,Which of the following is a characteristic adverse effect or safety concern associated with Hydrochlorothiazide?,Headache,Thyroid dysfunction,Bronchospasm,Hyponatremia,D,Pharmacology
+17,Which change generally increases dissolution rate of a poorly soluble solid without altering its chemistry?,Reducing particle size,Reducing exposed surface area,Increasing diffusion-layer thickness,Decreasing agitation,A,Pharmaceutics
+17,Which mechanism best explains the pharmacological action of Clonidine?,Inhibits sodium-potassium ATPase,Blocks L-type calcium channels in vascular smooth muscle,Reduces central sympathetic outflow,Slows AV nodal conduction,C,Pharmacology
+17,How many mL of a 15% w/v stock are needed to prepare 440 mL of a 3% w/v solution by dilution?,2200 mL,352 mL,88 mL,220 mL,C,Pharmaceutical calculations
+17,Which term or structure matches this description: Oxygen transporting blood cell?,Pancreatic beta cell,Erythrocyte,Tricuspid valve,Gallbladder,B,Anatomy and physiology
+17,Which drug class includes Warfarin?,Loop diuretic,Vitamin K antagonist,Typical antipsychotic,H1 antihistamine,B,Pharmacology – drug classes
+17,A patient on warfarin requires monitoring of anticoagulant effect. Which test is routinely used?,Platelet count alone,INR,Bleeding time,Serum creatinine,B,Pharmacology
+17,Which of the following is a characteristic adverse effect or safety concern associated with Albendazole?,Hepatic injury,Optic neuritis,Taste disturbance,Hepatic enzyme elevation,D,Pharmacology
+17,Which description best matches Gel?,Liquid immobilized in a network,Dosage form placed within tissue,Solid preparation dissolved slowly in mouth,Improves powder flow,A,Pharmaceutics – terminology
+17,What is the chemical formula of Water?,C2H5OH,H2O,NaCl,CaCO3,B,Pharmaceutical chemistry
+17,Which vitamin deficiency is associated with megaloblastic anemia with neurological signs?,Vitamin B3,Vitamin B12,Vitamin A,Vitamin D,B,Biochemistry – vitamins
+17,An IV infusion of 324 mL is to run over 3 hours with a 15 drops/mL set. What is the calculated rate?,108 drops/min,13.5 drops/min,54 drops/min,27 drops/min,D,Pharmaceutical calculations
+17,Which of the following is a characteristic adverse effect or safety concern associated with Omeprazole?,Bloating,Headache,Oral candidiasis,Hypomagnesemia with prolonged use,D,Pharmacology
+17,Which medicine belongs to the Thiazide diuretic class?,Furosemide,Lidocaine,Ondansetron,Hydrochlorothiazide,D,Pharmacology – drug classes
+17,Why is an enteric coating applied to some tablets?,To eliminate all drug metabolism,To resist gastric release and release later in the intestine,To increase tablet friability,To guarantee immediate gastric release,B,Pharmaceutics
+17,Which drug–class pairing is correct for Mannitol?,Osmotic diuretic,Nonselective beta blocker,Class III antiarrhythmic,Thiazide diuretic,A,Pharmacology
+17,Which drug is best matched to this mechanism: inhibits HMG-CoA reductase?,Clopidogrel,Atorvastatin,Pioglitazone,Nitroglycerin,B,Pharmacology
+17,Which mechanism best explains the pharmacological action of Carbidopa?,Activates mu opioid receptors,Blocks central dopamine D2 receptors,Reversibly inhibits cyclooxygenase,Reduces peripheral levodopa conversion,D,Pharmacology
+17,Which characteristic constituent is associated with Turmeric?,Curcumin,Gingerols,Piperine,Colchicine,A,Pharmacognosy – plant constituents
+17,Which route is applied to the skin?,Intramuscular,Topical,Intravenous,Oral,B,General pharmacy
+17,Which drug is best matched to this mechanism: inhibits bacterial DNA gyrase and topoisomerase IV?,Amoxicillin,Fluconazole,Ciprofloxacin,Doxycycline,C,Pharmacology
+17,Which term or structure matches this description: Medicines held on a hospital ward?,Autoclave,Batch number,VED analysis,Floor stock,D,Hospital and community pharmacy
+17,Which of the following is a characteristic adverse effect or safety concern associated with Amlodipine?,Peripheral edema,Bronchospasm,Thyroid dysfunction,Bleeding,A,Pharmacology
+17,A hypothetical IV bolus of 440 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,2200 L,88 L,176 L,44 L,B,Pharmaceutical calculations
+17,Which dosage form is intended for rectal insertion?,Lozenge,Capsule,Syrup,Suppository,D,General pharmacy
+17,Oral dose 270 mg yields AUC 54; IV dose 135 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,77.5 %,67.5 %,135 %,33.75 %,B,Pharmaceutical calculations
+17,Which mechanism best explains the pharmacological action of Ethambutol?,Inhibits parasite microtubule formation,Causes misreading of bacterial mRNA,Interferes with arabinogalactan synthesis,Forms reactive intermediates that damage microbial DNA,C,Pharmacology
+17,Which term or structure matches this description: Functional unit of kidney?,Thyroid follicular cell,Cerebellum,Nephron,Pancreatic beta cell,C,Anatomy and physiology
+17,Which process is designed to eliminate all viable microorganisms including bacterial spores?,Antisepsis,Sterilization,Routine cleaning,Sanitation,B,Microbiology
+17,Which of the following is a characteristic adverse effect or safety concern associated with Loperamide?,Ototoxicity,Constipation,QT interval prolongation,Hypersensitivity reactions,B,Pharmacology
+17,Which description best matches Aseptic technique?,Prevention of microbial contamination,Reduction of pathogenic microorganisms on objects,Approved list of medicines,Classification by criticality,A,Hospital and community pharmacy
+17,A 270 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,10530 g,13500 g,10800 g,5400 g,C,Pharmaceutical calculations
+17,Which mechanism best explains the pharmacological action of Sildenafil?,Reduces proximal tubular bicarbonate reabsorption,Competitively blocks muscarinic receptors,Stimulates alpha and beta adrenoceptors,Reduces cGMP breakdown,D,Pharmacology
+18,Which of the following is a characteristic adverse effect or safety concern associated with Fluoxetine?,Sexual dysfunction,Severe neutropenia,Behavioral changes,Gastrointestinal bleeding,A,Pharmacology
+18,Which drug is best matched to this mechanism: prolongs GABA-A chloride channel opening duration?,Phenobarbital,Amphotericin B,Phenytoin,Fluoxetine,A,Pharmacology
+18,Which drug class includes Enalapril?,Tetracycline antibiotic,H2 receptor blocker,ACE inhibitor,Thyroid hormone,C,Pharmacology – drug classes
+18,Which drug–class pairing is correct for Verapamil?,Central alpha-2 agonist,P2Y12 inhibitor,Non-dihydropyridine calcium channel blocker,Thiazide diuretic,C,Pharmacology
+18,An IV infusion of 448 mL is to run over 4 hours with a 15 drops/mL set. What is the calculated rate?,56 drops/min,14 drops/min,112 drops/min,28 drops/min,D,Pharmaceutical calculations
+18,A hypothetical prescription specifies 200 mg three times daily for 6 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,120 tablets,720 tablets,360 tablets,366 tablets,C,Pharmaceutical calculations
+18,Which drug class includes Simvastatin?,Statin,Cephalosporin antibiotic,Tetracycline antibiotic,ACE inhibitor,A,Pharmacology – drug classes
+18,Which drug class includes Metronidazole?,Nitroimidazole,Parenteral anticoagulant,Thyroid hormone,Proton pump inhibitor,A,Pharmacology – drug classes
+18,Which description best matches Autoclave?,Sterilization by saturated steam under pressure,Detection and prevention of adverse medicine effects,End of labeled shelf life,Removal of affected products from distribution,A,Hospital and community pharmacy
+18,Which property of a surfactant is used to guide selection for oil-in-water emulsions?,Refractive index alone,Melting point of water,Hydrophilic-lipophilic balance,Atomic number,C,Pharmaceutics
+18,Which drug–class pairing is correct for Carbimazole?,Acetylcholinesterase inhibitor,Amide local anesthetic,Antimuscarinic,Thionamide,D,Pharmacology
+18,Which agent reverses the anticoagulant effect of unfractionated heparin?,Acetylcysteine,Protamine sulfate,Naloxone,Vitamin K,B,Pharmacology
+18,Which drug is best matched to this mechanism: stimulates renal V2 receptors?,Atropine,Desmopressin,Methotrexate,Neostigmine,B,Pharmacology
+18,"Using alligation, how much of a 14% preparation is required to make 840 g of 6% by mixing with a 2% preparation?",560 g,210 g,280 g,420 g,C,Pharmaceutical calculations
+18,Which of the following is a characteristic adverse effect or safety concern associated with Metformin?,Gastrointestinal intolerance,Fluid retention,Gastrointestinal symptoms,Bleeding and elevated INR,A,Pharmacology
+18,What is the chemical formula of Magnesium hydroxide?,H2O2,Mg(OH)2,Al(OH)3,C2H5OH,B,Pharmaceutical chemistry
+18,Which drug is best matched to this mechanism: reduces incretin degradation?,Empagliflozin,Sitagliptin,Budesonide,Ipratropium,B,Pharmacology
+18,Which medicine belongs to the Antimuscarinic bronchodilator class?,Metronidazole,Ipratropium,Glibenclamide,Clopidogrel,B,Pharmacology – drug classes
+18,A pharmacy uses 84 units per day. Supplier lead time is 7 days and safety stock is 168 units. What reorder point should be used?,588 units,168 units,756 units,840 units,C,Pharmaceutical calculations
+18,Which deficiency manifestation is associated with Vitamin B3?,Scurvy,Pellagra,Beriberi,Megaloblastic anemia with neurological signs,B,Biochemistry – vitamins
+18,Which characteristic constituent is associated with Belladonna?,Eugenol,Atropine,Reserpine,Emetine,B,Pharmacognosy – plant constituents
+18,Which description best matches Bioavailability?,Formation of loose particle aggregates,Sweetened hydroalcoholic oral liquid,Fraction reaching systemic circulation unchanged,Settling of dispersed particles,C,Pharmaceutics – terminology
+18,Oral dose 280 mg yields AUC 56; IV dose 140 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,140 %,80 %,70 %,35 %,C,Pharmaceutical calculations
+18,Which blood components help clot formation?,Red cells,Albumin only,Platelets,Glucose,C,General pharmacy
+18,Which listed natural source is associated with Glycyrrhizin?,Rauwolfia,Senna,Liquorice,Clove,C,Pharmacognosy – plant constituents
+18,Which compound has formula H2O?,Magnesium hydroxide,Water,Aluminium hydroxide,Acetic acid,B,Pharmaceutical chemistry
+18,Which listed natural source is associated with Sennosides?,Aloe latex,Colchicum,Black pepper,Senna,D,Pharmacognosy – plant constituents
+18,Which description best matches FIFO?,First expiry first out,Removal of affected products from distribution,First in first out,Detection and prevention of adverse medicine effects,C,Hospital and community pharmacy
+18,Which drug is best matched to this mechanism: reduces acetylcholine breakdown?,Oxytocin,Adrenaline,Misoprostol,Neostigmine,D,Pharmacology
+18,Which drug–class pairing is correct for Carbamazepine?,Barbiturate,Dibenzazepine anticonvulsant,Dopamine precursor,Typical antipsychotic,B,Pharmacology
+18,Which medicine belongs to the P2Y12 inhibitor class?,Clopidogrel,Albendazole,Amoxicillin,Heparin,A,Pharmacology – drug classes
+18,Which drug is best matched to this mechanism: relaxes smooth muscle in prostate and bladder neck?,Neostigmine,Tamsulosin,Adrenaline,Atropine,B,Pharmacology
+18,Which compound has formula NH4Cl?,Ammonium chloride,Sodium chloride,Acetic acid,Silver nitrate,A,Pharmaceutical chemistry
+18,Which of the following is a characteristic adverse effect or safety concern associated with Atorvastatin?,Thyroid dysfunction,Gastrointestinal intolerance,Bleeding,Myopathy,D,Pharmacology
+18,Which term or structure matches this description: Glucagon secretion?,Alveolus,Right ventricle,Pancreatic alpha cell,Hepatocyte,C,Anatomy and physiology
+18,A hypothetical IV bolus of 460 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,184 L,2300 L,46 L,92 L,D,Pharmaceutical calculations
+18,Which mechanism best explains the pharmacological action of Warfarin?,Inhibits ADP-mediated platelet activation,Increases nitric oxide signaling,Inhibits vitamin K epoxide reductase,Inhibits intestinal NPC1L1 transporter,C,Pharmacology
+18,Which medicine belongs to the Parenteral anticoagulant class?,Ciprofloxacin,Heparin,Lidocaine,Hydrochlorothiazide,B,Pharmacology – drug classes
+18,Which vitamin deficiency causes rickets in children?,Vitamin D,Vitamin K,Vitamin B1,Vitamin C,A,General pharmacy
+18,Which term or structure matches this description: Major site of nutrient absorption?,Left ventricle,Right ventricle,Small intestine,Thyroid follicular cell,C,Anatomy and physiology
+18,A 280 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,11200 g,10920 g,5600 g,14000 g,A,Pharmaceutical calculations
+18,An ideal first-order drug sample contains 224 mg. Its half-life is 5 hours. How much remains after 15 hours?,28 mg,56 mg,14 mg,112 mg,A,Pharmaceutical calculations
+18,Which term or structure matches this description: Separation by particle size?,Glidant,Sieving,Half-life,Suspension,B,Pharmaceutics – terminology
+18,Which description best matches Expiry date?,Protecting private patient information,Stock isolated pending quality decision,First in first out,End of labeled shelf life,D,Hospital and community pharmacy
+18,Which disease is associated with Salmonella Typhi?,Rabies,Typhoid fever,Candidiasis,Whooping cough,B,Microbiology – organisms
+18,Which drug class includes Heparin?,Short acting beta-2 agonist,Sulfonylurea,Statin,Parenteral anticoagulant,D,Pharmacology – drug classes
+18,How many mL of a 20% w/v stock are needed to prepare 460 mL of a 4% w/v solution by dilution?,92 mL,230 mL,2300 mL,368 mL,A,Pharmaceutical calculations
+18,Which drug class includes Prednisolone?,Glucocorticoid,Angiotensin receptor blocker,Benzodiazepine,Penicillin antibiotic,A,Pharmacology – drug classes
+18,A one-compartment drug has apparent volume 92 L and elimination rate constant 0.2 per hour. Calculate clearance.,460 L/h,18.4 L/h,184 L/h,46 L/h,B,Pharmaceutical calculations
+18,Which medicine belongs to the ACE inhibitor class?,Salbutamol,Enalapril,Allopurinol,Prednisolone,B,Pharmacology – drug classes
+19,Which compound has formula C2H5OH?,Ammonium chloride,Silver nitrate,Ethanol,Sodium hydroxide,C,Pharmaceutical chemistry
+19,Which route involves injection into muscle?,Intramuscular,Topical,Oral,Intravenous,A,General pharmacy
+19,Which mechanism best explains the pharmacological action of Pioglitazone?,Reduces incretin degradation,Closes beta-cell ATP-sensitive potassium channels,Blocks cysteinyl leukotriene type 1 receptor,Activates PPAR-gamma,D,Pharmacology
+19,A 290 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,11600 g,11310 g,14500 g,5800 g,A,Pharmaceutical calculations
+19,Which drug is best matched to this mechanism: stimulates muscarinic receptors?,Cetirizine,Pilocarpine,Dobutamine,Finasteride,B,Pharmacology
+19,A product is subject to a batch-specific recall. Which information identifies affected stock?,Shelf number alone,Retail price,Batch or lot number,Tablet color alone,C,Hospital and community pharmacy
+19,Which drug–class pairing is correct for Carbidopa?,Xanthine oxidase inhibitor,Peripheral decarboxylase inhibitor,Tricyclic antidepressant,Opioid analgesic,B,Pharmacology
+19,Which drug class includes Acyclovir?,Amide local anesthetic,Antiviral,P2Y12 inhibitor,Vitamin K antagonist,B,Pharmacology – drug classes
+19,Which description best matches Emulsion?,Dispersion of two immiscible liquids,Compressed solid dosage form,Dosage form placed within tissue,Particle size reduction,A,Pharmaceutics – terminology
+19,Which of the following is a characteristic adverse effect or safety concern associated with Celecoxib?,Cardiovascular thrombotic risk,CNS toxicity at excessive levels,Gastrointestinal bleeding,Respiratory depression,A,Pharmacology
+19,Which medicine belongs to the H2 receptor blocker class?,Famotidine,Metformin,Enalapril,Lidocaine,A,Pharmacology – drug classes
+19,A one-compartment drug has apparent volume 96 L and elimination rate constant 0.2 per hour. Calculate clearance.,480 L/h,48 L/h,19.2 L/h,192 L/h,C,Pharmaceutical calculations
+19,Which drug–class pairing is correct for Amphotericin B?,Benzodiazepine,Triazole antifungal,Antifolate antibacterial,Polyene antifungal,D,Pharmacology
+19,Which of the following is a characteristic adverse effect or safety concern associated with Carbidopa?,Dyskinesia,Nausea in combination therapy,Severe neutropenia,Respiratory depression,B,Pharmacology
+19,Which drug–class pairing is correct for Trimethoprim?,Antifolate antibacterial,Macrolide,Rifamycin,Antimycobacterial arabinosyl transferase inhibitor,A,Pharmacology
+19,Which compound has formula C6H12O6?,Water,Carbon dioxide,Glucose,Acetic acid,C,Pharmaceutical chemistry
+19,Which disease is associated with Neisseria gonorrhoeae?,Rabies,Botulism,Gonorrhea,Diphtheria,C,Microbiology – organisms
+19,Which drug class includes Haloperidol?,Typical antipsychotic,5-HT3 antagonist,Sulfonylurea,SSRI,A,Pharmacology – drug classes
+19,Which vitamin deficiency is associated with pellagra?,Vitamin B12,Vitamin K,Vitamin A,Vitamin B3,D,Biochemistry – vitamins
+19,A hypothetical prescription specifies 210 mg three times daily for 7 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,448 tablets,882 tablets,441 tablets,147 tablets,C,Pharmaceutical calculations
+19,Which term or structure matches this description: Fraction reaching systemic circulation unchanged?,Lubricant,Pessary,Bioavailability,Gel,C,Pharmaceutics – terminology
+19,An ideal first-order drug sample contains 232 mg. Its half-life is 6 hours. How much remains after 18 hours?,58 mg,29 mg,14.5 mg,116 mg,B,Pharmaceutical calculations
+19,Which disease is associated with Treponema pallidum?,Syphilis,Typhoid fever,Rabies,Diphtheria,A,Microbiology – organisms
+19,Which term or structure matches this description: Valve between right atrium and ventricle?,Tricuspid valve,Hepatocyte,Small intestine,Right ventricle,A,Anatomy and physiology
+19,Which mechanism is shared by omeprazole and pantoprazole?,Activation of muscarinic receptors,Inhibition of gastric H+/K+ ATPase,Neutralization of existing acid,Blockade of H1 receptors,B,Pharmacology
+19,Which drug–class pairing is correct for Digoxin?,P2Y12 inhibitor,Cardiac glycoside,Nonselective beta blocker,Dihydropyridine calcium channel blocker,B,Pharmacology
+19,Which compound has formula H2O2?,Calcium carbonate,Potassium permanganate,Hydrogen peroxide,Aluminium hydroxide,C,Pharmaceutical chemistry
+19,Which mechanism best explains the pharmacological action of Dobutamine?,Stimulates alpha and beta adrenoceptors,Increases cardiac contractility via beta-1 signaling,Activates uterine oxytocin receptors,Stimulates muscarinic receptors,B,Pharmacology
+19,Which medicine belongs to the Beta blocker class?,Haloperidol,Amoxicillin,Atenolol,Metronidazole,C,Pharmacology – drug classes
+19,A hypothetical IV bolus of 480 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,192 L,96 L,2400 L,48 L,B,Pharmaceutical calculations
+19,Which description best matches Gallbladder?,Functional cell of nervous system,Valve between left atrium and ventricle,Valve between right atrium and ventricle,Stores and concentrates bile,D,Anatomy and physiology
+19,Which term or structure matches this description: Stock isolated pending quality decision?,Recall,Expiry date,Quarantine stock,Formulary,C,Hospital and community pharmacy
+19,Which characteristic constituent is associated with Peppermint?,Curcumin,Ephedrine,Menthol,Aloin,C,Pharmacognosy – plant constituents
+19,How many mL of a 25% w/v stock are needed to prepare 480 mL of a 5% w/v solution by dilution?,240 mL,384 mL,96 mL,2400 mL,C,Pharmaceutical calculations
+19,Which drug class includes Gentamicin?,Aminoglycoside antibiotic,NSAID,Antiviral,P2Y12 inhibitor,A,Pharmacology – drug classes
+19,Which plant is a major source of eugenol?,Clove,Rauwolfia,Aloe,Senna,A,General pharmacy
+19,Which drug is best matched to this mechanism: blocks central dopamine D2 receptors?,Levodopa,Carbamazepine,Fluoxetine,Haloperidol,D,Pharmacology
+19,Which drug is best matched to this mechanism: reduces peripheral levodopa conversion?,Amitriptyline,Levodopa,Carbidopa,Haloperidol,C,Pharmacology
+19,A pharmacy uses 87 units per day. Supplier lead time is 8 days and safety stock is 174 units. What reorder point should be used?,696 units,957 units,174 units,870 units,D,Pharmaceutical calculations
+19,Oral dose 290 mg yields AUC 58; IV dose 145 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,36.25 %,72.5 %,145 %,82.5 %,B,Pharmaceutical calculations
+19,Which medicine belongs to the Amide local anesthetic class?,Enalapril,Allopurinol,Ceftriaxone,Lidocaine,D,Pharmacology – drug classes
+19,Which characteristic constituent is associated with Senna?,Sennosides,Ephedrine,Emetine,Eugenol,A,Pharmacognosy – plant constituents
+19,An IV infusion of 580 mL is to run over 5 hours with a 15 drops/mL set. What is the calculated rate?,116 drops/min,14.5 drops/min,29 drops/min,58 drops/min,C,Pharmaceutical calculations
+19,Which drug is best matched to this mechanism: inhibits vitamin K epoxide reductase?,Atorvastatin,Amiodarone,Warfarin,Prazosin,C,Pharmacology
+19,"Using alligation, how much of a 15% preparation is required to make 870 g of 7% by mixing with a 3% preparation?",290 g,580 g,435 g,217.5 g,A,Pharmaceutical calculations
+19,Which process increases particle size to improve powder flow before compression?,Sieving alone,Trituration,Micronization,Granulation,D,Pharmaceutics
+19,Which mechanism best explains the pharmacological action of Metronidazole?,Inhibits bacterial DNA gyrase and topoisomerase IV,Forms reactive intermediates that damage microbial DNA,Binds ergosterol and forms membrane pores,Inhibits bacterial DNA-dependent RNA polymerase,B,Pharmacology
+19,Which characteristic constituent is associated with Black pepper?,Gingerols,Aloin,Piperine,Atropine,C,Pharmacognosy – plant constituents
+19,Which mechanism best explains the pharmacological action of Heparin?,Inhibits intestinal NPC1L1 transporter,Increases nitric oxide signaling,Potentiates antithrombin activity,Reduces hepatic gluconeogenesis,C,Pharmacology
+19,Which mechanism best explains the pharmacological action of Terbinafine?,Stabilizes inactivated voltage-gated sodium channels,Inhibits viral DNA polymerase after activation,Increases parasite membrane calcium permeability,Inhibits fungal squalene epoxidase,D,Pharmacology
+20,Which compound has formula CO2?,Carbon dioxide,Water,Calcium carbonate,Glucose,A,Pharmaceutical chemistry
+20,Which medicine belongs to the SSRI class?,Fluconazole,Fluoxetine,Famotidine,Metformin,B,Pharmacology – drug classes
+20,Which term or structure matches this description: Promotes cohesion of tablet ingredients?,Suspension,Binder,Syrup,Tablet,B,Pharmaceutics – terminology
+20,A pharmacy uses 90 units per day. Supplier lead time is 5 days and safety stock is 180 units. What reorder point should be used?,720 units,450 units,630 units,180 units,C,Pharmaceutical calculations
+20,Which of the following is a characteristic adverse effect or safety concern associated with Tamsulosin?,Bradycardia,Tachycardia,Tachyarrhythmia,Orthostatic dizziness,D,Pharmacology
+20,Which description best matches Preservative?,Inhibits microbial growth,Improves powder flow,Sweetened hydroalcoholic oral liquid,Compressed solid dosage form,A,Pharmaceutics – terminology
+20,Which drug class includes Ceftriaxone?,Statin,Benzimidazole anthelmintic,Fluoroquinolone antibiotic,Cephalosporin antibiotic,D,Pharmacology – drug classes
+20,An ideal first-order drug sample contains 240 mg. Its half-life is 2 hours. How much remains after 6 hours?,30 mg,120 mg,60 mg,15 mg,A,Pharmaceutical calculations
+20,Which mechanism best explains the pharmacological action of Amlodipine?,Blocks aldosterone receptor,Blocks L-type calcium channels in vascular smooth muscle,Prolongs cardiac repolarization,Slows AV nodal conduction,B,Pharmacology
+20,Which reagent is commonly used in the limit test for chloride to produce turbidity?,Silver nitrate,Sodium hydroxide,Potassium permanganate,Barium chloride,A,Pharmaceutical chemistry
+20,A 300 g powder is 80% active ingredient. What final total mass gives a 2% w/w mixture after adding inert diluent?,15000 g,6000 g,11700 g,12000 g,D,Pharmaceutical calculations
+20,Which drug class is most directly associated with reduced potassium excretion?,Loop diuretics,Thiazide diuretics,Osmotic diuretics,Potassium-sparing diuretics,D,Pharmacology
+20,Which term or structure matches this description: Sterilization by saturated steam under pressure?,FSN analysis,FIFO,Cold chain,Autoclave,D,Hospital and community pharmacy
+20,Which mechanism best explains the pharmacological action of Amphotericin B?,Binds ergosterol and forms membrane pores,Inhibits fungal 14-alpha-demethylase,Increases parasite membrane calcium permeability,Prolongs GABA-A chloride channel opening duration,A,Pharmacology
+20,Which drug–class pairing is correct for Haloperidol?,Typical antipsychotic,Barbiturate,Dibenzazepine anticonvulsant,Dopamine precursor,A,Pharmacology
+20,Which drug–class pairing is correct for Alendronate?,Antimuscarinic,Vasopressin analogue,Predominantly beta-1 agonist,Bisphosphonate,D,Pharmacology
+20,Which organ primarily metabolizes many drugs?,Spleen,Heart,Skin,Liver,D,General pharmacy
+20,Which stain differentiates bacteria primarily by cell wall properties?,Simple methylene blue stain,Negative stain alone,Gram stain,Endospore stain alone,C,Microbiology
+20,Which of the following is a characteristic adverse effect or safety concern associated with Carbimazole?,Diarrhea,Agranulocytosis,Esophageal irritation,Retinal toxicity,B,Pharmacology
+20,Which description best matches Confidentiality?,Identifier for a production lot,Protecting private patient information,Removal of affected products from distribution,First in first out,B,Hospital and community pharmacy
+20,A buffer contains equal molar concentrations of weak acid and conjugate base. What is its pH approximately?,Twice pKa,Zero,Always 7,pKa,D,Pharmaceutical chemistry
+20,What is pharmacokinetics concerned with?,Drug packaging,Plant classification,Drug absorption distribution metabolism and excretion,Drug pricing,C,General pharmacy
+20,Which deficiency manifestation is associated with Vitamin A?,Pellagra,Scurvy,Rickets in children,Night blindness,D,Biochemistry – vitamins
+20,Which of the following is a characteristic adverse effect or safety concern associated with Lactulose?,Hyperkalemia,QT interval prolongation,Bloating,Constipation,C,Pharmacology
+20,Which drug class includes Atenolol?,Typical antipsychotic,Beta blocker,Tricyclic antidepressant,P2Y12 inhibitor,B,Pharmacology – drug classes
+20,Which medicine belongs to the Tetracycline antibiotic class?,Doxycycline,Levothyroxine,Metronidazole,Carbimazole,A,Pharmacology – drug classes
+20,Which mechanism best explains the pharmacological action of Finasteride?,Increases cardiac contractility via beta-1 signaling,Reduces acetylcholine breakdown,Relaxes smooth muscle in prostate and bladder neck,Reduces conversion of testosterone to DHT,D,Pharmacology
+20,Which drug–class pairing is correct for Empagliflozin?,SGLT2 inhibitor,Short-acting beta-2 agonist,Proton pump inhibitor,DPP-4 inhibitor,A,Pharmacology
+20,Which disease is associated with Candida albicans?,Candidiasis,Malaria,Tetanus,Whooping cough,A,Microbiology – organisms
+20,A hypothetical prescription specifies 220 mg three times daily for 3 days. Each tablet contains 10 mg and can be divided. How many tablets supply the course?,201 tablets,396 tablets,66 tablets,198 tablets,D,Pharmaceutical calculations
+20,An IV infusion of 240 mL is to run over 2 hours with a 15 drops/mL set. What is the calculated rate?,60 drops/min,120 drops/min,30 drops/min,15 drops/min,C,Pharmaceutical calculations
+20,Which of the following is a characteristic adverse effect or safety concern associated with Haloperidol?,Anticholinergic effects,Dyskinesia,Sedation,Acute dystonia,D,Pharmacology
+20,Which of the following is a characteristic adverse effect or safety concern associated with Amiodarone?,Heparin-induced thrombocytopenia,Bronchospasm,Headache,Thyroid dysfunction,D,Pharmacology
+20,Which mechanism best explains the pharmacological action of Omeprazole?,Increases colonic osmotic water retention,Stimulates beta-2 receptors,Inhibits gastric proton pump,Blocks histamine H2 receptors on parietal cells,C,Pharmacology
+20,A hypothetical IV bolus of 500 mg yields an extrapolated initial plasma concentration of 5 mg/L. What is the apparent volume of distribution?,200 L,2500 L,50 L,100 L,D,Pharmaceutical calculations
+20,Which term or structure matches this description: Site of pulmonary gas exchange?,Cerebellum,Alveolus,Right ventricle,Hypothalamus,B,Anatomy and physiology
+20,Which characteristic constituent is associated with Aloe latex?,Atropine,Cardiac glycosides,Aloin,Quinine,C,Pharmacognosy – plant constituents
+20,Which term or structure matches this description: Homogeneous molecular dispersion?,Lubricant,Gel,Antioxidant,Solution,D,Pharmaceutics – terminology
+20,"Using alligation, how much of a 16% preparation is required to make 900 g of 8% by mixing with a 4% preparation?",300 g,600 g,225 g,450 g,A,Pharmaceutical calculations
+20,How many mL of a 10% w/v stock are needed to prepare 500 mL of a 2% w/v solution by dilution?,250 mL,400 mL,100 mL,2500 mL,C,Pharmaceutical calculations
+20,Which adverse effect is most characteristic of nonselective beta blockade in susceptible asthmatic patients?,Osmotic diarrhea,Bronchospasm,Ototoxicity,Hyperthyroidism,B,Pharmacology
+20,Oral dose 300 mg yields AUC 60; IV dose 150 mg yields AUC 40 in the same units. Calculate absolute oral bioavailability.,85 %,150 %,75 %,37.5 %,C,Pharmaceutical calculations
+20,Which drug class includes Hydrochlorothiazide?,Thiazide diuretic,Xanthine oxidase inhibitor,Statin,Benzimidazole anthelmintic,A,Pharmacology – drug classes
+20,Which listed natural source is associated with Caffeine?,Coffee,Cinchona,Belladonna,Aloe latex,A,Pharmacognosy – plant constituents
+20,Which drug is best matched to this mechanism: reduces intestinal motility via mu receptors?,Lactulose,Ondansetron,Loperamide,Gentamicin,C,Pharmacology
+20,Which term or structure matches this description: Principal functional cell of liver?,Thyroid follicular cell,Hepatocyte,Mitral valve,Hypothalamus,B,Anatomy and physiology
+20,Which characteristic constituent is associated with Cinchona?,Cardiac glycosides,Piperine,Atropine,Quinine,D,Pharmacognosy – plant constituents
+20,A one-compartment drug has apparent volume 100 L and elimination rate constant 0.2 per hour. Calculate clearance.,50 L/h,500 L/h,20 L/h,200 L/h,C,Pharmaceutical calculations
+20,Which of the following is a characteristic adverse effect or safety concern associated with Misoprostol?,Diarrhea,Orthostatic dizziness,Somnolence,Bradycardia,A,Pharmacology
+20,Which of the following is a characteristic adverse effect or safety concern associated with Dobutamine?,Tachycardia,Metabolic acidosis,Hypotension with nitrates,Orthostatic dizziness,A,Pharmacology
